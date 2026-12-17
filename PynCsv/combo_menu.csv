@@ -1,0 +1,184 @@
+﻿Menu,Combo_Ke,Isi_Combo,Skor_Bukti_GoFood,Rincian_Bukti,Dasar_Kecocokan,Harga_Normal,Harga_Combo_Saran
+Ayam bakar,1,Ayam bakar + Nasi putih + Lalapan + Es jeruk,9.7,Nasi putih: 20 merchant; Lalapan: 9 merchant; Es jeruk: 0 merchant,Bukti lemah,45250.0,40500.0
+Ayam bakar,2,Ayam bakar + Nasi putih + Sambal bawang + Es teh manis,7.0,Nasi putih: 20 merchant; Sambal bawang: 0 merchant; Es teh manis: 1 merchant,Bukti lemah,42000.0,38000.0
+Ayam bakar,3,Ayam bakar + Nasi putih + Tahu + Tempe,7.0,Nasi putih: 20 merchant; Tahu: 1 merchant; Tempe: 0 merchant,Bukti lemah,48750.0,44000.0
+Ayam geprek,1,Ayam geprek + Nasi putih + Sambal bawang + Es teh manis,16.0,Nasi putih: 32 merchant; Sambal bawang: 11 merchant; Es teh manis: 5 merchant,Data GoFood,36000.0,32500.0
+Ayam geprek,2,Ayam geprek + Nasi putih + Telur + Es teh manis,12.3,Nasi putih: 32 merchant; Telur: 0 merchant; Es teh manis: 5 merchant,Bukti lemah,39000.0,35000.0
+Ayam geprek,3,Ayam geprek + Nasi putih + Tahu + Tempe,12.0,Nasi putih: 32 merchant; Tahu: 2 merchant; Tempe: 2 merchant,Bukti lemah,42750.0,38500.0
+Nasi goreng,1,Nasi goreng + Telur + Es teh manis,7.0,Telur: 11 merchant; Es teh manis: 3 merchant,Data GoFood,36250.0,32500.0
+Nasi goreng,2,Nasi goreng + Pangsit goreng + Es teh manis,1.5,Pangsit goreng: 0 merchant; Es teh manis: 3 merchant,Bukti lemah,43750.0,39500.0
+Nasi goreng,3,Nasi goreng + Kerupuk + Es jeruk,1.0,Kerupuk: 1 merchant; Es jeruk: 1 merchant,Bukti lemah,34500.0,31000.0
+Mi goreng,1,Mi goreng + Telur + Es teh manis,1.5,Telur: 3 merchant; Es teh manis: 0 merchant,Bukti lemah,32250.0,29000.0
+Mi goreng,2,Mi goreng + Kerupuk + Es jeruk,0.0,Kerupuk: 0 merchant; Es jeruk: 0 merchant,Pertimbangan kuliner,30500.0,27500.0
+Mi goreng,3,Mi goreng + Sate telur + Air mineral,0.0,Sate telur: 0 merchant; Air mineral: 0 merchant,Pertimbangan kuliner,,
+Nasi lemak,1,Nasi lemak + Telur + Es teh manis,0.0,Telur: 0 merchant; Es teh manis: 0 merchant,Pertimbangan kuliner,28250.0,25500.0
+Nasi lemak,2,Nasi lemak + Kerupuk + Es jeruk,0.0,Kerupuk: 0 merchant; Es jeruk: 0 merchant,Pertimbangan kuliner,26500.0,24000.0
+Nasi lemak,3,Nasi lemak + Sate telur + Air mineral,0.0,Sate telur: 0 merchant; Air mineral: 0 merchant,Pertimbangan kuliner,,
+Nasi uduk,1,Nasi uduk + Telur + Es teh manis,0.0,Telur: 0 merchant; Es teh manis: 0 merchant,Pertimbangan kuliner,19250.0,17500.0
+Nasi uduk,2,Nasi uduk + Kerupuk + Es jeruk,0.0,Kerupuk: 0 merchant; Es jeruk: 0 merchant,Pertimbangan kuliner,17500.0,16000.0
+Nasi uduk,3,Nasi uduk + Sate telur + Air mineral,0.0,Sate telur: 0 merchant; Air mineral: 0 merchant,Pertimbangan kuliner,,
+Bento,1,Bento + Telur + Es teh manis,0.5,Telur: 1 merchant; Es teh manis: 0 merchant,Bukti lemah,60850.0,55000.0
+Bento,2,Bento + Kerupuk + Es jeruk,0.0,Kerupuk: 0 merchant; Es jeruk: 0 merchant,Pertimbangan kuliner,59100.0,53000.0
+Bento,3,Bento + Sate telur + Air mineral,0.0,Sate telur: 0 merchant; Air mineral: 0 merchant,Pertimbangan kuliner,,
+Nasi Padang,1,Nasi Padang + Telur + Sambal ijo + Es teh manis,0.0,Telur: 0 merchant; Sambal ijo: 0 merchant; Es teh manis: 0 merchant,Pertimbangan kuliner,,
+Nasi Padang,2,Nasi Padang + Kerupuk + Teh hangat,0.0,Kerupuk: 0 merchant; Teh hangat: 0 merchant,Pertimbangan kuliner,,
+Nasi Padang,3,Nasi Padang + Tahu + Tempe + Es jeruk,0.0,Tahu: 0 merchant; Tempe: 0 merchant; Es jeruk: 0 merchant,Pertimbangan kuliner,,
+Rendang,1,Rendang + Nasi putih + Es teh manis,4.0,Nasi putih: 6 merchant; Es teh manis: 2 merchant,Bukti lemah,37000.0,33500.0
+Rendang,2,Rendang + Telur + Sambal ijo + Es teh manis,2.7,Telur: 3 merchant; Sambal ijo: 3 merchant; Es teh manis: 2 merchant,Bukti lemah,39250.0,35500.0
+Rendang,3,Rendang + Nasi putih + Kerupuk + Air mineral,2.0,Nasi putih: 6 merchant; Kerupuk: 0 merchant; Air mineral: 0 merchant,Bukti lemah,39750.0,36000.0
+Gudeg,1,Gudeg + Telur + Sambal ijo + Es teh manis,0.0,Telur: 0 merchant; Sambal ijo: 0 merchant; Es teh manis: 0 merchant,Pertimbangan kuliner,33250.0,30000.0
+Gudeg,2,Gudeg + Kerupuk + Teh hangat,0.0,Kerupuk: 0 merchant; Teh hangat: 0 merchant,Pertimbangan kuliner,25000.0,22500.0
+Gudeg,3,Gudeg + Tahu + Tempe + Es jeruk,0.0,Tahu: 0 merchant; Tempe: 0 merchant; Es jeruk: 0 merchant,Pertimbangan kuliner,42500.0,38000.0
+Opor ayam,1,Opor ayam + Telur + Sambal ijo + Es teh manis,0.0,Telur: 0 merchant; Sambal ijo: 0 merchant; Es teh manis: 0 merchant,Pertimbangan kuliner,,
+Opor ayam,2,Opor ayam + Kerupuk + Teh hangat,0.0,Kerupuk: 0 merchant; Teh hangat: 0 merchant,Pertimbangan kuliner,,
+Opor ayam,3,Opor ayam + Tahu + Tempe + Es jeruk,0.0,Tahu: 0 merchant; Tempe: 0 merchant; Es jeruk: 0 merchant,Pertimbangan kuliner,,
+Bakso,1,Bakso + Telur + Es teh manis,5.0,Telur: 9 merchant; Es teh manis: 1 merchant,Bukti lemah,30250.0,27000.0
+Bakso,2,Bakso + Pangsit goreng + Es teh manis,2.0,Pangsit goreng: 3 merchant; Es teh manis: 1 merchant,Bukti lemah,37750.0,34000.0
+Bakso,3,Bakso + Kerupuk + Es jeruk,1.5,Kerupuk: 3 merchant; Es jeruk: 0 merchant,Bukti lemah,28500.0,25500.0
+Mi ayam,1,Mi ayam + Telur + Es teh manis,1.5,Telur: 3 merchant; Es teh manis: 0 merchant,Bukti lemah,30750.0,27500.0
+Mi ayam,2,Mi ayam + Pangsit goreng + Es teh manis,1.0,Pangsit goreng: 2 merchant; Es teh manis: 0 merchant,Bukti lemah,38250.0,34500.0
+Mi ayam,3,Mi ayam + Kerupuk + Es jeruk,0.0,Kerupuk: 0 merchant; Es jeruk: 0 merchant,Pertimbangan kuliner,29000.0,26000.0
+Misoa,1,Misoa + Pangsit goreng + Es teh manis,0.0,Pangsit goreng: 0 merchant; Es teh manis: 0 merchant,Pertimbangan kuliner,,
+Misoa,2,Misoa + Kerupuk + Es jeruk,0.0,Kerupuk: 0 merchant; Es jeruk: 0 merchant,Pertimbangan kuliner,,
+Misoa,3,Misoa + Telur + Es teh manis,0.0,Telur: 0 merchant; Es teh manis: 0 merchant,Pertimbangan kuliner,,
+Seblak,1,Seblak + Telur + Es teh manis,2.5,Telur: 3 merchant; Es teh manis: 2 merchant,Bukti lemah,29750.0,27000.0
+Seblak,2,Seblak + Kerupuk + Es jeruk,2.0,Kerupuk: 4 merchant; Es jeruk: 0 merchant,Bukti lemah,28000.0,25000.0
+Seblak,3,Seblak + Pangsit goreng + Es teh manis,1.0,Pangsit goreng: 0 merchant; Es teh manis: 2 merchant,Bukti lemah,37250.0,33500.0
+Capcai,1,Capcai + Pangsit goreng + Es teh manis,0.0,Pangsit goreng: 0 merchant; Es teh manis: 0 merchant,Pertimbangan kuliner,49749.0,45000.0
+Capcai,2,Capcai + Kerupuk + Es jeruk,0.0,Kerupuk: 0 merchant; Es jeruk: 0 merchant,Pertimbangan kuliner,40499.0,36500.0
+Capcai,3,Capcai + Telur + Es teh manis,0.0,Telur: 0 merchant; Es teh manis: 0 merchant,Pertimbangan kuliner,42249.0,38000.0
+Soto Betawi,1,Soto Betawi + Nasi putih + Kerupuk + Es teh manis,0.0,Nasi putih: 0 merchant; Kerupuk: 0 merchant; Es teh manis: 0 merchant,Pertimbangan kuliner,40000.0,36000.0
+Soto Betawi,2,Soto Betawi + Sate telur + Teh hangat,0.0,Sate telur: 0 merchant; Teh hangat: 0 merchant,Pertimbangan kuliner,,
+Soto Betawi,3,Soto Betawi + Tempe + Es jeruk,0.0,Tempe: 0 merchant; Es jeruk: 0 merchant,Pertimbangan kuliner,43500.0,39000.0
+Soto ayam,1,Soto ayam + Nasi putih + Kerupuk + Es teh manis,0.0,Nasi putih: 0 merchant; Kerupuk: 0 merchant; Es teh manis: 0 merchant,Pertimbangan kuliner,38350.0,34500.0
+Soto ayam,2,Soto ayam + Sate telur + Teh hangat,0.0,Sate telur: 0 merchant; Teh hangat: 0 merchant,Pertimbangan kuliner,,
+Soto ayam,3,Soto ayam + Tempe + Es jeruk,0.0,Tempe: 0 merchant; Es jeruk: 0 merchant,Pertimbangan kuliner,41850.0,37500.0
+Rawon,1,Rawon + Nasi putih + Kerupuk + Es teh manis,0.0,Nasi putih: 0 merchant; Kerupuk: 0 merchant; Es teh manis: 0 merchant,Pertimbangan kuliner,42000.0,38000.0
+Rawon,2,Rawon + Sate telur + Teh hangat,0.0,Sate telur: 0 merchant; Teh hangat: 0 merchant,Pertimbangan kuliner,,
+Rawon,3,Rawon + Tempe + Es jeruk,0.0,Tempe: 0 merchant; Es jeruk: 0 merchant,Pertimbangan kuliner,45500.0,41000.0
+Bubur ayam,1,Bubur ayam + Nasi putih + Kerupuk + Es teh manis,0.0,Nasi putih: 0 merchant; Kerupuk: 0 merchant; Es teh manis: 0 merchant,Pertimbangan kuliner,34900.0,31500.0
+Bubur ayam,2,Bubur ayam + Sate telur + Teh hangat,0.0,Sate telur: 0 merchant; Teh hangat: 0 merchant,Pertimbangan kuliner,,
+Bubur ayam,3,Bubur ayam + Tempe + Es jeruk,0.0,Tempe: 0 merchant; Es jeruk: 0 merchant,Pertimbangan kuliner,38400.0,34500.0
+Gado-gado,1,Gado-gado + Nasi putih + Es jeruk,0.5,Nasi putih: 1 merchant; Es jeruk: 0 merchant,Bukti lemah,40750.0,36500.0
+Gado-gado,2,Gado-gado + Kerupuk + Es teh manis,0.0,Kerupuk: 0 merchant; Es teh manis: 0 merchant,Pertimbangan kuliner,33750.0,30500.0
+Gado-gado,3,Gado-gado + Telur + Es teh manis,0.0,Telur: 0 merchant; Es teh manis: 0 merchant,Pertimbangan kuliner,37750.0,34000.0
+Ketoprak,1,Ketoprak + Kerupuk + Es teh manis,0.0,Kerupuk: 0 merchant; Es teh manis: 0 merchant,Pertimbangan kuliner,66750.0,60000.0
+Ketoprak,2,Ketoprak + Nasi putih + Es jeruk,0.0,Nasi putih: 0 merchant; Es jeruk: 0 merchant,Pertimbangan kuliner,73750.0,66500.0
+Ketoprak,3,Ketoprak + Telur + Es teh manis,0.0,Telur: 0 merchant; Es teh manis: 0 merchant,Pertimbangan kuliner,70750.0,63500.0
+Sate maranggi,1,Sate maranggi + Kerupuk + Es teh manis,0.0,Kerupuk: 0 merchant; Es teh manis: 0 merchant,Pertimbangan kuliner,,
+Sate maranggi,2,Sate maranggi + Nasi putih + Es jeruk,0.0,Nasi putih: 0 merchant; Es jeruk: 0 merchant,Pertimbangan kuliner,,
+Sate maranggi,3,Sate maranggi + Telur + Es teh manis,0.0,Telur: 0 merchant; Es teh manis: 0 merchant,Pertimbangan kuliner,,
+Papeda,1,Papeda + Kerupuk + Es teh manis,0.0,Kerupuk: 0 merchant; Es teh manis: 0 merchant,Pertimbangan kuliner,,
+Papeda,2,Papeda + Nasi putih + Es jeruk,0.0,Nasi putih: 0 merchant; Es jeruk: 0 merchant,Pertimbangan kuliner,,
+Papeda,3,Papeda + Telur + Es teh manis,0.0,Telur: 0 merchant; Es teh manis: 0 merchant,Pertimbangan kuliner,,
+Hamburger,1,Hamburger + Kentang goreng + Soda,18.5,Kentang goreng: 18 merchant; Soda: 19 merchant,Data GoFood,64000.0,57500.0
+Hamburger,2,Hamburger + Kentang goreng + Es teh manis,9.5,Kentang goreng: 18 merchant; Es teh manis: 1 merchant,Bukti lemah,58750.0,53000.0
+Hamburger,3,Hamburger + Es krim + Soda,9.5,Es krim: 0 merchant; Soda: 19 merchant,Bukti lemah,60500.0,54500.0
+Piza,1,Piza + Kentang goreng + Soda,0.0,Kentang goreng: 0 merchant; Soda: 0 merchant,Pertimbangan kuliner,69500.0,62500.0
+Piza,2,Piza + Kentang goreng + Es teh manis,0.0,Kentang goreng: 0 merchant; Es teh manis: 0 merchant,Pertimbangan kuliner,64250.0,58000.0
+Piza,3,Piza + Dimsum + Jus jeruk,0.0,Dimsum: 0 merchant; Jus jeruk: 0 merchant,Pertimbangan kuliner,78000.0,70000.0
+Sushi,1,Sushi + Kentang goreng + Soda,0.0,Kentang goreng: 0 merchant; Soda: 0 merchant,Pertimbangan kuliner,63200.0,57000.0
+Sushi,2,Sushi + Kentang goreng + Es teh manis,0.0,Kentang goreng: 0 merchant; Es teh manis: 0 merchant,Pertimbangan kuliner,57950.0,52000.0
+Sushi,3,Sushi + Dimsum + Jus jeruk,0.0,Dimsum: 0 merchant; Jus jeruk: 0 merchant,Pertimbangan kuliner,71700.0,64500.0
+Bakwan,1,Bakwan + Es teh manis,0.0,Es teh manis: 0 merchant,Pertimbangan kuliner,25250.0,22500.0
+Bakwan,2,Bakwan + Sambal bawang + Es jeruk,0.0,Sambal bawang: 0 merchant; Es jeruk: 0 merchant,Pertimbangan kuliner,30500.0,27500.0
+Bakwan,3,Bakwan + Sambal kacang + Es teh manis,0.0,Sambal kacang: 0 merchant; Es teh manis: 0 merchant,Pertimbangan kuliner,28250.0,25500.0
+Cilok,1,Cilok + Es teh manis,0.0,Es teh manis: 0 merchant,Pertimbangan kuliner,18250.0,16500.0
+Cilok,2,Cilok + Sambal bawang + Es jeruk,0.0,Sambal bawang: 0 merchant; Es jeruk: 0 merchant,Pertimbangan kuliner,23500.0,21000.0
+Cilok,3,Cilok + Sambal kacang + Es teh manis,0.0,Sambal kacang: 0 merchant; Es teh manis: 0 merchant,Pertimbangan kuliner,21250.0,19000.0
+Cireng,1,Cireng + Es teh manis,0.0,Es teh manis: 0 merchant,Pertimbangan kuliner,21125.0,19000.0
+Cireng,2,Cireng + Sambal bawang + Es jeruk,0.0,Sambal bawang: 0 merchant; Es jeruk: 0 merchant,Pertimbangan kuliner,26375.0,23500.0
+Cireng,3,Cireng + Sambal kacang + Es teh manis,0.0,Sambal kacang: 0 merchant; Es teh manis: 0 merchant,Pertimbangan kuliner,24125.0,21500.0
+Dimsum,1,Dimsum + Es teh manis,1.0,Es teh manis: 1 merchant,Bukti lemah,26250.0,23500.0
+Dimsum,2,Dimsum + Sambal kacang + Es teh manis,0.5,Sambal kacang: 0 merchant; Es teh manis: 1 merchant,Bukti lemah,29250.0,26500.0
+Dimsum,3,Dimsum + Sambal bawang + Es jeruk,0.0,Sambal bawang: 0 merchant; Es jeruk: 0 merchant,Pertimbangan kuliner,31500.0,28500.0
+Lumpia,1,Lumpia + Es teh manis,0.0,Es teh manis: 0 merchant,Pertimbangan kuliner,23250.0,21000.0
+Lumpia,2,Lumpia + Sambal bawang + Es jeruk,0.0,Sambal bawang: 0 merchant; Es jeruk: 0 merchant,Pertimbangan kuliner,28500.0,25500.0
+Lumpia,3,Lumpia + Sambal kacang + Es teh manis,0.0,Sambal kacang: 0 merchant; Es teh manis: 0 merchant,Pertimbangan kuliner,26250.0,23500.0
+Siomay,1,Siomay + Es teh manis,1.0,Es teh manis: 1 merchant,Bukti lemah,21250.0,19000.0
+Siomay,2,Siomay + Sambal kacang + Es teh manis,1.0,Sambal kacang: 1 merchant; Es teh manis: 1 merchant,Bukti lemah,24250.0,22000.0
+Siomay,3,Siomay + Sambal bawang + Es jeruk,0.0,Sambal bawang: 0 merchant; Es jeruk: 0 merchant,Pertimbangan kuliner,26500.0,24000.0
+Pempek,1,Pempek + Es teh manis,0.0,Es teh manis: 0 merchant,Pertimbangan kuliner,25250.0,22500.0
+Pempek,2,Pempek + Sambal bawang + Es jeruk,0.0,Sambal bawang: 0 merchant; Es jeruk: 0 merchant,Pertimbangan kuliner,30500.0,27500.0
+Pempek,3,Pempek + Sambal kacang + Es teh manis,0.0,Sambal kacang: 0 merchant; Es teh manis: 0 merchant,Pertimbangan kuliner,28250.0,25500.0
+Tempe mendoan,1,Tempe mendoan + Es teh manis,0.0,Es teh manis: 0 merchant,Pertimbangan kuliner,21250.0,19000.0
+Tempe mendoan,2,Tempe mendoan + Sambal bawang + Es jeruk,0.0,Sambal bawang: 0 merchant; Es jeruk: 0 merchant,Pertimbangan kuliner,26500.0,24000.0
+Tempe mendoan,3,Tempe mendoan + Sambal kacang + Es teh manis,0.0,Sambal kacang: 0 merchant; Es teh manis: 0 merchant,Pertimbangan kuliner,24250.0,22000.0
+Wonton,1,Wonton + Es teh manis,0.0,Es teh manis: 0 merchant,Pertimbangan kuliner,29950.0,27000.0
+Wonton,2,Wonton + Sambal bawang + Es jeruk,0.0,Sambal bawang: 0 merchant; Es jeruk: 0 merchant,Pertimbangan kuliner,35200.0,31500.0
+Wonton,3,Wonton + Sambal kacang + Es teh manis,0.0,Sambal kacang: 0 merchant; Es teh manis: 0 merchant,Pertimbangan kuliner,32950.0,29500.0
+Bento cake,1,Bento cake + Kopi susu,0.0,Kopi susu: 0 merchant,Pertimbangan kuliner,,
+Bento cake,2,Bento cake + Kopi hitam,0.0,Kopi hitam: 0 merchant,Pertimbangan kuliner,,
+Bento cake,3,Bento cake + Es teh manis,0.0,Es teh manis: 0 merchant,Pertimbangan kuliner,,
+Bolu kukus,1,Bolu kukus + Kopi susu,0.0,Kopi susu: 0 merchant,Pertimbangan kuliner,25500.0,23000.0
+Bolu kukus,2,Bolu kukus + Kopi hitam,0.0,Kopi hitam: 0 merchant,Pertimbangan kuliner,26500.0,24000.0
+Bolu kukus,3,Bolu kukus + Es teh manis,0.0,Es teh manis: 0 merchant,Pertimbangan kuliner,14750.0,13500.0
+Bomboloni,1,Bomboloni + Susu cokelat,1.0,Susu cokelat: 1 merchant,Bukti lemah,37500.0,34000.0
+Bomboloni,2,Bomboloni + Kopi susu,0.0,Kopi susu: 0 merchant,Pertimbangan kuliner,31500.0,28500.0
+Bomboloni,3,Bomboloni + Kopi hitam,0.0,Kopi hitam: 0 merchant,Pertimbangan kuliner,32500.0,29000.0
+Donat,1,Donat + Susu cokelat,1.0,Susu cokelat: 1 merchant,Bukti lemah,27400.0,24500.0
+Donat,2,Donat + Kopi susu,0.0,Kopi susu: 0 merchant,Pertimbangan kuliner,21400.0,19500.0
+Donat,3,Donat + Kopi hitam,0.0,Kopi hitam: 0 merchant,Pertimbangan kuliner,22400.0,20000.0
+Kroisan,1,Kroisan + Kopi susu,0.0,Kopi susu: 0 merchant,Pertimbangan kuliner,49500.0,44500.0
+Kroisan,2,Kroisan + Kopi hitam,0.0,Kopi hitam: 0 merchant,Pertimbangan kuliner,50500.0,45500.0
+Kroisan,3,Kroisan + Es teh manis,0.0,Es teh manis: 0 merchant,Pertimbangan kuliner,38750.0,35000.0
+Kukis,1,Kukis + Kopi susu,0.0,Kopi susu: 0 merchant,Pertimbangan kuliner,37000.0,33500.0
+Kukis,2,Kukis + Kopi hitam,0.0,Kopi hitam: 0 merchant,Pertimbangan kuliner,38000.0,34000.0
+Kukis,3,Kukis + Es teh manis,0.0,Es teh manis: 0 merchant,Pertimbangan kuliner,26250.0,23500.0
+Lapis legit,1,Lapis legit + Kopi susu,0.0,Kopi susu: 0 merchant,Pertimbangan kuliner,137950.0,124000.0
+Lapis legit,2,Lapis legit + Kopi hitam,0.0,Kopi hitam: 0 merchant,Pertimbangan kuliner,138950.0,125000.0
+Lapis legit,3,Lapis legit + Es teh manis,0.0,Es teh manis: 0 merchant,Pertimbangan kuliner,127200.0,114500.0
+Martabak,1,Martabak + Kopi susu,0.0,Kopi susu: 0 merchant,Pertimbangan kuliner,79700.0,71500.0
+Martabak,2,Martabak + Kopi hitam,0.0,Kopi hitam: 0 merchant,Pertimbangan kuliner,80700.0,72500.0
+Martabak,3,Martabak + Es teh manis,0.0,Es teh manis: 0 merchant,Pertimbangan kuliner,68950.0,62000.0
+Mille crepes,1,Mille crepes + Kopi susu,0.0,Kopi susu: 0 merchant,Pertimbangan kuliner,54000.0,48500.0
+Mille crepes,2,Mille crepes + Kopi hitam,0.0,Kopi hitam: 0 merchant,Pertimbangan kuliner,55000.0,49500.0
+Mille crepes,3,Mille crepes + Es teh manis,0.0,Es teh manis: 0 merchant,Pertimbangan kuliner,43250.0,39000.0
+Moci,1,Moci + Kopi susu,0.0,Kopi susu: 0 merchant,Pertimbangan kuliner,42000.0,38000.0
+Moci,2,Moci + Kopi hitam,0.0,Kopi hitam: 0 merchant,Pertimbangan kuliner,43000.0,38500.0
+Moci,3,Moci + Es teh manis,0.0,Es teh manis: 0 merchant,Pertimbangan kuliner,31250.0,28000.0
+Es krim,1,Es krim + Kukis,3.0,Kukis: 3 merchant,Data GoFood,33000.0,29500.0
+Es krim,2,Es krim + Roti bakar,0.0,Roti bakar: 0 merchant,Pertimbangan kuliner,25000.0,22500.0
+Es krim,3,Es krim + Pisang goreng,0.0,Pisang goreng: 0 merchant,Pertimbangan kuliner,29500.0,26500.0
+Es teler,1,Es teler + Kukis,0.0,Kukis: 0 merchant,Pertimbangan kuliner,35000.0,31500.0
+Es teler,2,Es teler + Roti bakar,0.0,Roti bakar: 0 merchant,Pertimbangan kuliner,27000.0,24500.0
+Es teler,3,Es teler + Pisang goreng,0.0,Pisang goreng: 0 merchant,Pertimbangan kuliner,31500.0,28500.0
+Mango Sticky Rice,1,Mango Sticky Rice + Kukis,0.0,Kukis: 0 merchant,Pertimbangan kuliner,,
+Mango Sticky Rice,2,Mango Sticky Rice + Roti bakar,0.0,Roti bakar: 0 merchant,Pertimbangan kuliner,,
+Mango Sticky Rice,3,Mango Sticky Rice + Pisang goreng,0.0,Pisang goreng: 0 merchant,Pertimbangan kuliner,,
+Salad buah,1,Salad buah + Kukis,0.0,Kukis: 0 merchant,Pertimbangan kuliner,41400.0,37500.0
+Salad buah,2,Salad buah + Roti bakar,0.0,Roti bakar: 0 merchant,Pertimbangan kuliner,33400.0,30000.0
+Salad buah,3,Salad buah + Pisang goreng,0.0,Pisang goreng: 0 merchant,Pertimbangan kuliner,37900.0,34000.0
+Air soda,1,Air soda + Kentang goreng,0.0,Kentang goreng: 0 merchant,Pertimbangan kuliner,34500.0,31000.0
+Air soda,2,Air soda + Roti bakar,0.0,Roti bakar: 0 merchant,Pertimbangan kuliner,30000.0,27000.0
+Air soda,3,Air soda + Dimsum,0.0,Dimsum: 0 merchant,Pertimbangan kuliner,38000.0,34000.0
+Jus,1,Jus + Kentang goreng,0.0,Kentang goreng: 0 merchant,Pertimbangan kuliner,31500.0,28500.0
+Jus,2,Jus + Roti bakar,0.0,Roti bakar: 0 merchant,Pertimbangan kuliner,27000.0,24500.0
+Jus,3,Jus + Dimsum,0.0,Dimsum: 0 merchant,Pertimbangan kuliner,35000.0,31500.0
+Smoothies,1,Smoothies + Kentang goreng,0.0,Kentang goreng: 0 merchant,Pertimbangan kuliner,45000.0,40500.0
+Smoothies,2,Smoothies + Roti bakar,0.0,Roti bakar: 0 merchant,Pertimbangan kuliner,40500.0,36500.0
+Smoothies,3,Smoothies + Dimsum,0.0,Dimsum: 0 merchant,Pertimbangan kuliner,48500.0,43500.0
+Kopi,1,Kopi + Donat,0.0,Donat: 0 merchant,Pertimbangan kuliner,23077.0,21000.0
+Kopi,2,Kopi + Roti bakar,0.0,Roti bakar: 0 merchant,Pertimbangan kuliner,30677.0,27500.0
+Kopi,3,Kopi + Pisang goreng,0.0,Pisang goreng: 0 merchant,Pertimbangan kuliner,35177.0,31500.0
+Kopi susu,1,Kopi susu + Kukis,1.0,Kukis: 1 merchant,Bukti lemah,37000.0,33500.0
+Kopi susu,2,Kopi susu + Donat,0.0,Donat: 0 merchant,Pertimbangan kuliner,21400.0,19500.0
+Kopi susu,3,Kopi susu + Roti bakar,0.0,Roti bakar: 0 merchant,Pertimbangan kuliner,29000.0,26000.0
+Matcha,1,Matcha + Donat,0.0,Donat: 0 merchant,Pertimbangan kuliner,30400.0,27500.0
+Matcha,2,Matcha + Roti bakar,0.0,Roti bakar: 0 merchant,Pertimbangan kuliner,38000.0,34000.0
+Matcha,3,Matcha + Pisang goreng,0.0,Pisang goreng: 0 merchant,Pertimbangan kuliner,42500.0,38000.0
+Susu,1,Susu + Donat,0.0,Donat: 0 merchant,Pertimbangan kuliner,12400.0,11000.0
+Susu,2,Susu + Roti bakar,0.0,Roti bakar: 0 merchant,Pertimbangan kuliner,20000.0,18000.0
+Susu,3,Susu + Pisang goreng,0.0,Pisang goreng: 0 merchant,Pertimbangan kuliner,24500.0,22000.0
+Susu cokelat,1,Susu cokelat + Donat,0.0,Donat: 0 merchant,Pertimbangan kuliner,18900.0,17000.0
+Susu cokelat,2,Susu cokelat + Roti bakar,0.0,Roti bakar: 0 merchant,Pertimbangan kuliner,26500.0,24000.0
+Susu cokelat,3,Susu cokelat + Pisang goreng,0.0,Pisang goreng: 0 merchant,Pertimbangan kuliner,31000.0,28000.0
+Teh,1,Teh + Donat,0.0,Donat: 0 merchant,Pertimbangan kuliner,11400.0,10500.0
+Teh,2,Teh + Roti bakar,0.0,Roti bakar: 0 merchant,Pertimbangan kuliner,19000.0,17000.0
+Teh,3,Teh + Pisang goreng,0.0,Pisang goreng: 0 merchant,Pertimbangan kuliner,23500.0,21000.0
+Teh Thailand,1,Teh Thailand + Donat,0.0,Donat: 0 merchant,Pertimbangan kuliner,19400.0,17500.0
+Teh Thailand,2,Teh Thailand + Roti bakar,0.0,Roti bakar: 0 merchant,Pertimbangan kuliner,27000.0,24500.0
+Teh Thailand,3,Teh Thailand + Pisang goreng,0.0,Pisang goreng: 0 merchant,Pertimbangan kuliner,31500.0,28500.0
+Teh susu,1,Teh susu + Donat,0.0,Donat: 0 merchant,Pertimbangan kuliner,25400.0,23000.0
+Teh susu,2,Teh susu + Roti bakar,0.0,Roti bakar: 0 merchant,Pertimbangan kuliner,33000.0,29500.0
+Teh susu,3,Teh susu + Pisang goreng,0.0,Pisang goreng: 0 merchant,Pertimbangan kuliner,37500.0,34000.0

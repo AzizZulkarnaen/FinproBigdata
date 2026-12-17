@@ -1,0 +1,1771 @@
+{
+  "Ayam bakar": [
+    {
+      "rank": 1,
+      "name": "Ayam bakar + Nasi putih + Lalapan + Es jeruk",
+      "proof": 9.7,
+      "basis": "Bukti lemah",
+      "normalPrice": 45250,
+      "suggestedPrice": 40500,
+      "detail": "Nasi putih: 20 merchant; Lalapan: 9 merchant; Es jeruk: 0 merchant"
+    },
+    {
+      "rank": 2,
+      "name": "Ayam bakar + Nasi putih + Sambal bawang + Es teh manis",
+      "proof": 7,
+      "basis": "Bukti lemah",
+      "normalPrice": 42000,
+      "suggestedPrice": 38000,
+      "detail": "Nasi putih: 20 merchant; Sambal bawang: 0 merchant; Es teh manis: 1 merchant"
+    },
+    {
+      "rank": 3,
+      "name": "Ayam bakar + Nasi putih + Tahu + Tempe",
+      "proof": 7,
+      "basis": "Bukti lemah",
+      "normalPrice": 48750,
+      "suggestedPrice": 44000,
+      "detail": "Nasi putih: 20 merchant; Tahu: 1 merchant; Tempe: 0 merchant"
+    }
+  ],
+  "Ayam geprek": [
+    {
+      "rank": 1,
+      "name": "Ayam geprek + Nasi putih + Sambal bawang + Es teh manis",
+      "proof": 16,
+      "basis": "Data GoFood",
+      "normalPrice": 36000,
+      "suggestedPrice": 32500,
+      "detail": "Nasi putih: 32 merchant; Sambal bawang: 11 merchant; Es teh manis: 5 merchant"
+    },
+    {
+      "rank": 2,
+      "name": "Ayam geprek + Nasi putih + Telur + Es teh manis",
+      "proof": 12.3,
+      "basis": "Bukti lemah",
+      "normalPrice": 39000,
+      "suggestedPrice": 35000,
+      "detail": "Nasi putih: 32 merchant; Telur: 0 merchant; Es teh manis: 5 merchant"
+    },
+    {
+      "rank": 3,
+      "name": "Ayam geprek + Nasi putih + Tahu + Tempe",
+      "proof": 12,
+      "basis": "Bukti lemah",
+      "normalPrice": 42750,
+      "suggestedPrice": 38500,
+      "detail": "Nasi putih: 32 merchant; Tahu: 2 merchant; Tempe: 2 merchant"
+    }
+  ],
+  "Nasi goreng": [
+    {
+      "rank": 1,
+      "name": "Nasi goreng + Telur + Es teh manis",
+      "proof": 7,
+      "basis": "Data GoFood",
+      "normalPrice": 36250,
+      "suggestedPrice": 32500,
+      "detail": "Telur: 11 merchant; Es teh manis: 3 merchant"
+    },
+    {
+      "rank": 2,
+      "name": "Nasi goreng + Pangsit goreng + Es teh manis",
+      "proof": 1.5,
+      "basis": "Bukti lemah",
+      "normalPrice": 43750,
+      "suggestedPrice": 39500,
+      "detail": "Pangsit goreng: 0 merchant; Es teh manis: 3 merchant"
+    },
+    {
+      "rank": 3,
+      "name": "Nasi goreng + Kerupuk + Es jeruk",
+      "proof": 1,
+      "basis": "Bukti lemah",
+      "normalPrice": 34500,
+      "suggestedPrice": 31000,
+      "detail": "Kerupuk: 1 merchant; Es jeruk: 1 merchant"
+    }
+  ],
+  "Mi goreng": [
+    {
+      "rank": 1,
+      "name": "Mi goreng + Telur + Es teh manis",
+      "proof": 1.5,
+      "basis": "Bukti lemah",
+      "normalPrice": 32250,
+      "suggestedPrice": 29000,
+      "detail": "Telur: 3 merchant; Es teh manis: 0 merchant"
+    },
+    {
+      "rank": 2,
+      "name": "Mi goreng + Kerupuk + Es jeruk",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 30500,
+      "suggestedPrice": 27500,
+      "detail": "Kerupuk: 0 merchant; Es jeruk: 0 merchant"
+    },
+    {
+      "rank": 3,
+      "name": "Mi goreng + Sate telur + Air mineral",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": null,
+      "suggestedPrice": null,
+      "detail": "Sate telur: 0 merchant; Air mineral: 0 merchant"
+    }
+  ],
+  "Nasi lemak": [
+    {
+      "rank": 1,
+      "name": "Nasi lemak + Telur + Es teh manis",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 28250,
+      "suggestedPrice": 25500,
+      "detail": "Telur: 0 merchant; Es teh manis: 0 merchant"
+    },
+    {
+      "rank": 2,
+      "name": "Nasi lemak + Kerupuk + Es jeruk",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 26500,
+      "suggestedPrice": 24000,
+      "detail": "Kerupuk: 0 merchant; Es jeruk: 0 merchant"
+    },
+    {
+      "rank": 3,
+      "name": "Nasi lemak + Sate telur + Air mineral",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": null,
+      "suggestedPrice": null,
+      "detail": "Sate telur: 0 merchant; Air mineral: 0 merchant"
+    }
+  ],
+  "Nasi uduk": [
+    {
+      "rank": 1,
+      "name": "Nasi uduk + Telur + Es teh manis",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 19250,
+      "suggestedPrice": 17500,
+      "detail": "Telur: 0 merchant; Es teh manis: 0 merchant"
+    },
+    {
+      "rank": 2,
+      "name": "Nasi uduk + Kerupuk + Es jeruk",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 17500,
+      "suggestedPrice": 16000,
+      "detail": "Kerupuk: 0 merchant; Es jeruk: 0 merchant"
+    },
+    {
+      "rank": 3,
+      "name": "Nasi uduk + Sate telur + Air mineral",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": null,
+      "suggestedPrice": null,
+      "detail": "Sate telur: 0 merchant; Air mineral: 0 merchant"
+    }
+  ],
+  "Bento": [
+    {
+      "rank": 1,
+      "name": "Bento + Telur + Es teh manis",
+      "proof": 0.5,
+      "basis": "Bukti lemah",
+      "normalPrice": 60850,
+      "suggestedPrice": 55000,
+      "detail": "Telur: 1 merchant; Es teh manis: 0 merchant"
+    },
+    {
+      "rank": 2,
+      "name": "Bento + Kerupuk + Es jeruk",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 59100,
+      "suggestedPrice": 53000,
+      "detail": "Kerupuk: 0 merchant; Es jeruk: 0 merchant"
+    },
+    {
+      "rank": 3,
+      "name": "Bento + Sate telur + Air mineral",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": null,
+      "suggestedPrice": null,
+      "detail": "Sate telur: 0 merchant; Air mineral: 0 merchant"
+    }
+  ],
+  "Nasi Padang": [
+    {
+      "rank": 1,
+      "name": "Nasi Padang + Telur + Sambal ijo + Es teh manis",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": null,
+      "suggestedPrice": null,
+      "detail": "Telur: 0 merchant; Sambal ijo: 0 merchant; Es teh manis: 0 merchant"
+    },
+    {
+      "rank": 2,
+      "name": "Nasi Padang + Kerupuk + Teh hangat",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": null,
+      "suggestedPrice": null,
+      "detail": "Kerupuk: 0 merchant; Teh hangat: 0 merchant"
+    },
+    {
+      "rank": 3,
+      "name": "Nasi Padang + Tahu + Tempe + Es jeruk",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": null,
+      "suggestedPrice": null,
+      "detail": "Tahu: 0 merchant; Tempe: 0 merchant; Es jeruk: 0 merchant"
+    }
+  ],
+  "Rendang": [
+    {
+      "rank": 1,
+      "name": "Rendang + Nasi putih + Es teh manis",
+      "proof": 4,
+      "basis": "Bukti lemah",
+      "normalPrice": 37000,
+      "suggestedPrice": 33500,
+      "detail": "Nasi putih: 6 merchant; Es teh manis: 2 merchant"
+    },
+    {
+      "rank": 2,
+      "name": "Rendang + Telur + Sambal ijo + Es teh manis",
+      "proof": 2.7,
+      "basis": "Bukti lemah",
+      "normalPrice": 39250,
+      "suggestedPrice": 35500,
+      "detail": "Telur: 3 merchant; Sambal ijo: 3 merchant; Es teh manis: 2 merchant"
+    },
+    {
+      "rank": 3,
+      "name": "Rendang + Nasi putih + Kerupuk + Air mineral",
+      "proof": 2,
+      "basis": "Bukti lemah",
+      "normalPrice": 39750,
+      "suggestedPrice": 36000,
+      "detail": "Nasi putih: 6 merchant; Kerupuk: 0 merchant; Air mineral: 0 merchant"
+    }
+  ],
+  "Gudeg": [
+    {
+      "rank": 1,
+      "name": "Gudeg + Telur + Sambal ijo + Es teh manis",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 33250,
+      "suggestedPrice": 30000,
+      "detail": "Telur: 0 merchant; Sambal ijo: 0 merchant; Es teh manis: 0 merchant"
+    },
+    {
+      "rank": 2,
+      "name": "Gudeg + Kerupuk + Teh hangat",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 25000,
+      "suggestedPrice": 22500,
+      "detail": "Kerupuk: 0 merchant; Teh hangat: 0 merchant"
+    },
+    {
+      "rank": 3,
+      "name": "Gudeg + Tahu + Tempe + Es jeruk",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 42500,
+      "suggestedPrice": 38000,
+      "detail": "Tahu: 0 merchant; Tempe: 0 merchant; Es jeruk: 0 merchant"
+    }
+  ],
+  "Opor ayam": [
+    {
+      "rank": 1,
+      "name": "Opor ayam + Telur + Sambal ijo + Es teh manis",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": null,
+      "suggestedPrice": null,
+      "detail": "Telur: 0 merchant; Sambal ijo: 0 merchant; Es teh manis: 0 merchant"
+    },
+    {
+      "rank": 2,
+      "name": "Opor ayam + Kerupuk + Teh hangat",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": null,
+      "suggestedPrice": null,
+      "detail": "Kerupuk: 0 merchant; Teh hangat: 0 merchant"
+    },
+    {
+      "rank": 3,
+      "name": "Opor ayam + Tahu + Tempe + Es jeruk",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": null,
+      "suggestedPrice": null,
+      "detail": "Tahu: 0 merchant; Tempe: 0 merchant; Es jeruk: 0 merchant"
+    }
+  ],
+  "Bakso": [
+    {
+      "rank": 1,
+      "name": "Bakso + Telur + Es teh manis",
+      "proof": 5,
+      "basis": "Bukti lemah",
+      "normalPrice": 30250,
+      "suggestedPrice": 27000,
+      "detail": "Telur: 9 merchant; Es teh manis: 1 merchant"
+    },
+    {
+      "rank": 2,
+      "name": "Bakso + Pangsit goreng + Es teh manis",
+      "proof": 2,
+      "basis": "Bukti lemah",
+      "normalPrice": 37750,
+      "suggestedPrice": 34000,
+      "detail": "Pangsit goreng: 3 merchant; Es teh manis: 1 merchant"
+    },
+    {
+      "rank": 3,
+      "name": "Bakso + Kerupuk + Es jeruk",
+      "proof": 1.5,
+      "basis": "Bukti lemah",
+      "normalPrice": 28500,
+      "suggestedPrice": 25500,
+      "detail": "Kerupuk: 3 merchant; Es jeruk: 0 merchant"
+    }
+  ],
+  "Mi ayam": [
+    {
+      "rank": 1,
+      "name": "Mi ayam + Telur + Es teh manis",
+      "proof": 1.5,
+      "basis": "Bukti lemah",
+      "normalPrice": 30750,
+      "suggestedPrice": 27500,
+      "detail": "Telur: 3 merchant; Es teh manis: 0 merchant"
+    },
+    {
+      "rank": 2,
+      "name": "Mi ayam + Pangsit goreng + Es teh manis",
+      "proof": 1,
+      "basis": "Bukti lemah",
+      "normalPrice": 38250,
+      "suggestedPrice": 34500,
+      "detail": "Pangsit goreng: 2 merchant; Es teh manis: 0 merchant"
+    },
+    {
+      "rank": 3,
+      "name": "Mi ayam + Kerupuk + Es jeruk",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 29000,
+      "suggestedPrice": 26000,
+      "detail": "Kerupuk: 0 merchant; Es jeruk: 0 merchant"
+    }
+  ],
+  "Misoa": [
+    {
+      "rank": 1,
+      "name": "Misoa + Pangsit goreng + Es teh manis",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": null,
+      "suggestedPrice": null,
+      "detail": "Pangsit goreng: 0 merchant; Es teh manis: 0 merchant"
+    },
+    {
+      "rank": 2,
+      "name": "Misoa + Kerupuk + Es jeruk",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": null,
+      "suggestedPrice": null,
+      "detail": "Kerupuk: 0 merchant; Es jeruk: 0 merchant"
+    },
+    {
+      "rank": 3,
+      "name": "Misoa + Telur + Es teh manis",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": null,
+      "suggestedPrice": null,
+      "detail": "Telur: 0 merchant; Es teh manis: 0 merchant"
+    }
+  ],
+  "Seblak": [
+    {
+      "rank": 1,
+      "name": "Seblak + Telur + Es teh manis",
+      "proof": 2.5,
+      "basis": "Bukti lemah",
+      "normalPrice": 29750,
+      "suggestedPrice": 27000,
+      "detail": "Telur: 3 merchant; Es teh manis: 2 merchant"
+    },
+    {
+      "rank": 2,
+      "name": "Seblak + Kerupuk + Es jeruk",
+      "proof": 2,
+      "basis": "Bukti lemah",
+      "normalPrice": 28000,
+      "suggestedPrice": 25000,
+      "detail": "Kerupuk: 4 merchant; Es jeruk: 0 merchant"
+    },
+    {
+      "rank": 3,
+      "name": "Seblak + Pangsit goreng + Es teh manis",
+      "proof": 1,
+      "basis": "Bukti lemah",
+      "normalPrice": 37250,
+      "suggestedPrice": 33500,
+      "detail": "Pangsit goreng: 0 merchant; Es teh manis: 2 merchant"
+    }
+  ],
+  "Capcai": [
+    {
+      "rank": 1,
+      "name": "Capcai + Pangsit goreng + Es teh manis",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 49749,
+      "suggestedPrice": 45000,
+      "detail": "Pangsit goreng: 0 merchant; Es teh manis: 0 merchant"
+    },
+    {
+      "rank": 2,
+      "name": "Capcai + Kerupuk + Es jeruk",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 40499,
+      "suggestedPrice": 36500,
+      "detail": "Kerupuk: 0 merchant; Es jeruk: 0 merchant"
+    },
+    {
+      "rank": 3,
+      "name": "Capcai + Telur + Es teh manis",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 42249,
+      "suggestedPrice": 38000,
+      "detail": "Telur: 0 merchant; Es teh manis: 0 merchant"
+    }
+  ],
+  "Soto Betawi": [
+    {
+      "rank": 1,
+      "name": "Soto Betawi + Nasi putih + Kerupuk + Es teh manis",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 40000,
+      "suggestedPrice": 36000,
+      "detail": "Nasi putih: 0 merchant; Kerupuk: 0 merchant; Es teh manis: 0 merchant"
+    },
+    {
+      "rank": 2,
+      "name": "Soto Betawi + Sate telur + Teh hangat",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": null,
+      "suggestedPrice": null,
+      "detail": "Sate telur: 0 merchant; Teh hangat: 0 merchant"
+    },
+    {
+      "rank": 3,
+      "name": "Soto Betawi + Tempe + Es jeruk",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 43500,
+      "suggestedPrice": 39000,
+      "detail": "Tempe: 0 merchant; Es jeruk: 0 merchant"
+    }
+  ],
+  "Soto ayam": [
+    {
+      "rank": 1,
+      "name": "Soto ayam + Nasi putih + Kerupuk + Es teh manis",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 38350,
+      "suggestedPrice": 34500,
+      "detail": "Nasi putih: 0 merchant; Kerupuk: 0 merchant; Es teh manis: 0 merchant"
+    },
+    {
+      "rank": 2,
+      "name": "Soto ayam + Sate telur + Teh hangat",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": null,
+      "suggestedPrice": null,
+      "detail": "Sate telur: 0 merchant; Teh hangat: 0 merchant"
+    },
+    {
+      "rank": 3,
+      "name": "Soto ayam + Tempe + Es jeruk",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 41850,
+      "suggestedPrice": 37500,
+      "detail": "Tempe: 0 merchant; Es jeruk: 0 merchant"
+    }
+  ],
+  "Rawon": [
+    {
+      "rank": 1,
+      "name": "Rawon + Nasi putih + Kerupuk + Es teh manis",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 42000,
+      "suggestedPrice": 38000,
+      "detail": "Nasi putih: 0 merchant; Kerupuk: 0 merchant; Es teh manis: 0 merchant"
+    },
+    {
+      "rank": 2,
+      "name": "Rawon + Sate telur + Teh hangat",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": null,
+      "suggestedPrice": null,
+      "detail": "Sate telur: 0 merchant; Teh hangat: 0 merchant"
+    },
+    {
+      "rank": 3,
+      "name": "Rawon + Tempe + Es jeruk",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 45500,
+      "suggestedPrice": 41000,
+      "detail": "Tempe: 0 merchant; Es jeruk: 0 merchant"
+    }
+  ],
+  "Bubur ayam": [
+    {
+      "rank": 1,
+      "name": "Bubur ayam + Nasi putih + Kerupuk + Es teh manis",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 34900,
+      "suggestedPrice": 31500,
+      "detail": "Nasi putih: 0 merchant; Kerupuk: 0 merchant; Es teh manis: 0 merchant"
+    },
+    {
+      "rank": 2,
+      "name": "Bubur ayam + Sate telur + Teh hangat",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": null,
+      "suggestedPrice": null,
+      "detail": "Sate telur: 0 merchant; Teh hangat: 0 merchant"
+    },
+    {
+      "rank": 3,
+      "name": "Bubur ayam + Tempe + Es jeruk",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 38400,
+      "suggestedPrice": 34500,
+      "detail": "Tempe: 0 merchant; Es jeruk: 0 merchant"
+    }
+  ],
+  "Gado-gado": [
+    {
+      "rank": 1,
+      "name": "Gado-gado + Nasi putih + Es jeruk",
+      "proof": 0.5,
+      "basis": "Bukti lemah",
+      "normalPrice": 40750,
+      "suggestedPrice": 36500,
+      "detail": "Nasi putih: 1 merchant; Es jeruk: 0 merchant"
+    },
+    {
+      "rank": 2,
+      "name": "Gado-gado + Kerupuk + Es teh manis",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 33750,
+      "suggestedPrice": 30500,
+      "detail": "Kerupuk: 0 merchant; Es teh manis: 0 merchant"
+    },
+    {
+      "rank": 3,
+      "name": "Gado-gado + Telur + Es teh manis",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 37750,
+      "suggestedPrice": 34000,
+      "detail": "Telur: 0 merchant; Es teh manis: 0 merchant"
+    }
+  ],
+  "Ketoprak": [
+    {
+      "rank": 1,
+      "name": "Ketoprak + Kerupuk + Es teh manis",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 66750,
+      "suggestedPrice": 60000,
+      "detail": "Kerupuk: 0 merchant; Es teh manis: 0 merchant"
+    },
+    {
+      "rank": 2,
+      "name": "Ketoprak + Nasi putih + Es jeruk",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 73750,
+      "suggestedPrice": 66500,
+      "detail": "Nasi putih: 0 merchant; Es jeruk: 0 merchant"
+    },
+    {
+      "rank": 3,
+      "name": "Ketoprak + Telur + Es teh manis",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 70750,
+      "suggestedPrice": 63500,
+      "detail": "Telur: 0 merchant; Es teh manis: 0 merchant"
+    }
+  ],
+  "Sate maranggi": [
+    {
+      "rank": 1,
+      "name": "Sate maranggi + Kerupuk + Es teh manis",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": null,
+      "suggestedPrice": null,
+      "detail": "Kerupuk: 0 merchant; Es teh manis: 0 merchant"
+    },
+    {
+      "rank": 2,
+      "name": "Sate maranggi + Nasi putih + Es jeruk",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": null,
+      "suggestedPrice": null,
+      "detail": "Nasi putih: 0 merchant; Es jeruk: 0 merchant"
+    },
+    {
+      "rank": 3,
+      "name": "Sate maranggi + Telur + Es teh manis",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": null,
+      "suggestedPrice": null,
+      "detail": "Telur: 0 merchant; Es teh manis: 0 merchant"
+    }
+  ],
+  "Papeda": [
+    {
+      "rank": 1,
+      "name": "Papeda + Kerupuk + Es teh manis",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": null,
+      "suggestedPrice": null,
+      "detail": "Kerupuk: 0 merchant; Es teh manis: 0 merchant"
+    },
+    {
+      "rank": 2,
+      "name": "Papeda + Nasi putih + Es jeruk",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": null,
+      "suggestedPrice": null,
+      "detail": "Nasi putih: 0 merchant; Es jeruk: 0 merchant"
+    },
+    {
+      "rank": 3,
+      "name": "Papeda + Telur + Es teh manis",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": null,
+      "suggestedPrice": null,
+      "detail": "Telur: 0 merchant; Es teh manis: 0 merchant"
+    }
+  ],
+  "Hamburger": [
+    {
+      "rank": 1,
+      "name": "Hamburger + Kentang goreng + Soda",
+      "proof": 18.5,
+      "basis": "Data GoFood",
+      "normalPrice": 64000,
+      "suggestedPrice": 57500,
+      "detail": "Kentang goreng: 18 merchant; Soda: 19 merchant"
+    },
+    {
+      "rank": 2,
+      "name": "Hamburger + Kentang goreng + Es teh manis",
+      "proof": 9.5,
+      "basis": "Bukti lemah",
+      "normalPrice": 58750,
+      "suggestedPrice": 53000,
+      "detail": "Kentang goreng: 18 merchant; Es teh manis: 1 merchant"
+    },
+    {
+      "rank": 3,
+      "name": "Hamburger + Es krim + Soda",
+      "proof": 9.5,
+      "basis": "Bukti lemah",
+      "normalPrice": 60500,
+      "suggestedPrice": 54500,
+      "detail": "Es krim: 0 merchant; Soda: 19 merchant"
+    }
+  ],
+  "Piza": [
+    {
+      "rank": 1,
+      "name": "Piza + Kentang goreng + Soda",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 69500,
+      "suggestedPrice": 62500,
+      "detail": "Kentang goreng: 0 merchant; Soda: 0 merchant"
+    },
+    {
+      "rank": 2,
+      "name": "Piza + Kentang goreng + Es teh manis",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 64250,
+      "suggestedPrice": 58000,
+      "detail": "Kentang goreng: 0 merchant; Es teh manis: 0 merchant"
+    },
+    {
+      "rank": 3,
+      "name": "Piza + Dimsum + Jus jeruk",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 78000,
+      "suggestedPrice": 70000,
+      "detail": "Dimsum: 0 merchant; Jus jeruk: 0 merchant"
+    }
+  ],
+  "Sushi": [
+    {
+      "rank": 1,
+      "name": "Sushi + Kentang goreng + Soda",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 63200,
+      "suggestedPrice": 57000,
+      "detail": "Kentang goreng: 0 merchant; Soda: 0 merchant"
+    },
+    {
+      "rank": 2,
+      "name": "Sushi + Kentang goreng + Es teh manis",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 57950,
+      "suggestedPrice": 52000,
+      "detail": "Kentang goreng: 0 merchant; Es teh manis: 0 merchant"
+    },
+    {
+      "rank": 3,
+      "name": "Sushi + Dimsum + Jus jeruk",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 71700,
+      "suggestedPrice": 64500,
+      "detail": "Dimsum: 0 merchant; Jus jeruk: 0 merchant"
+    }
+  ],
+  "Bakwan": [
+    {
+      "rank": 1,
+      "name": "Bakwan + Es teh manis",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 25250,
+      "suggestedPrice": 22500,
+      "detail": "Es teh manis: 0 merchant"
+    },
+    {
+      "rank": 2,
+      "name": "Bakwan + Sambal bawang + Es jeruk",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 30500,
+      "suggestedPrice": 27500,
+      "detail": "Sambal bawang: 0 merchant; Es jeruk: 0 merchant"
+    },
+    {
+      "rank": 3,
+      "name": "Bakwan + Sambal kacang + Es teh manis",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 28250,
+      "suggestedPrice": 25500,
+      "detail": "Sambal kacang: 0 merchant; Es teh manis: 0 merchant"
+    }
+  ],
+  "Cilok": [
+    {
+      "rank": 1,
+      "name": "Cilok + Es teh manis",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 18250,
+      "suggestedPrice": 16500,
+      "detail": "Es teh manis: 0 merchant"
+    },
+    {
+      "rank": 2,
+      "name": "Cilok + Sambal bawang + Es jeruk",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 23500,
+      "suggestedPrice": 21000,
+      "detail": "Sambal bawang: 0 merchant; Es jeruk: 0 merchant"
+    },
+    {
+      "rank": 3,
+      "name": "Cilok + Sambal kacang + Es teh manis",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 21250,
+      "suggestedPrice": 19000,
+      "detail": "Sambal kacang: 0 merchant; Es teh manis: 0 merchant"
+    }
+  ],
+  "Cireng": [
+    {
+      "rank": 1,
+      "name": "Cireng + Es teh manis",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 21125,
+      "suggestedPrice": 19000,
+      "detail": "Es teh manis: 0 merchant"
+    },
+    {
+      "rank": 2,
+      "name": "Cireng + Sambal bawang + Es jeruk",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 26375,
+      "suggestedPrice": 23500,
+      "detail": "Sambal bawang: 0 merchant; Es jeruk: 0 merchant"
+    },
+    {
+      "rank": 3,
+      "name": "Cireng + Sambal kacang + Es teh manis",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 24125,
+      "suggestedPrice": 21500,
+      "detail": "Sambal kacang: 0 merchant; Es teh manis: 0 merchant"
+    }
+  ],
+  "Dimsum": [
+    {
+      "rank": 1,
+      "name": "Dimsum + Es teh manis",
+      "proof": 1,
+      "basis": "Bukti lemah",
+      "normalPrice": 26250,
+      "suggestedPrice": 23500,
+      "detail": "Es teh manis: 1 merchant"
+    },
+    {
+      "rank": 2,
+      "name": "Dimsum + Sambal kacang + Es teh manis",
+      "proof": 0.5,
+      "basis": "Bukti lemah",
+      "normalPrice": 29250,
+      "suggestedPrice": 26500,
+      "detail": "Sambal kacang: 0 merchant; Es teh manis: 1 merchant"
+    },
+    {
+      "rank": 3,
+      "name": "Dimsum + Sambal bawang + Es jeruk",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 31500,
+      "suggestedPrice": 28500,
+      "detail": "Sambal bawang: 0 merchant; Es jeruk: 0 merchant"
+    }
+  ],
+  "Lumpia": [
+    {
+      "rank": 1,
+      "name": "Lumpia + Es teh manis",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 23250,
+      "suggestedPrice": 21000,
+      "detail": "Es teh manis: 0 merchant"
+    },
+    {
+      "rank": 2,
+      "name": "Lumpia + Sambal bawang + Es jeruk",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 28500,
+      "suggestedPrice": 25500,
+      "detail": "Sambal bawang: 0 merchant; Es jeruk: 0 merchant"
+    },
+    {
+      "rank": 3,
+      "name": "Lumpia + Sambal kacang + Es teh manis",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 26250,
+      "suggestedPrice": 23500,
+      "detail": "Sambal kacang: 0 merchant; Es teh manis: 0 merchant"
+    }
+  ],
+  "Siomay": [
+    {
+      "rank": 1,
+      "name": "Siomay + Es teh manis",
+      "proof": 1,
+      "basis": "Bukti lemah",
+      "normalPrice": 21250,
+      "suggestedPrice": 19000,
+      "detail": "Es teh manis: 1 merchant"
+    },
+    {
+      "rank": 2,
+      "name": "Siomay + Sambal kacang + Es teh manis",
+      "proof": 1,
+      "basis": "Bukti lemah",
+      "normalPrice": 24250,
+      "suggestedPrice": 22000,
+      "detail": "Sambal kacang: 1 merchant; Es teh manis: 1 merchant"
+    },
+    {
+      "rank": 3,
+      "name": "Siomay + Sambal bawang + Es jeruk",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 26500,
+      "suggestedPrice": 24000,
+      "detail": "Sambal bawang: 0 merchant; Es jeruk: 0 merchant"
+    }
+  ],
+  "Pempek": [
+    {
+      "rank": 1,
+      "name": "Pempek + Es teh manis",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 25250,
+      "suggestedPrice": 22500,
+      "detail": "Es teh manis: 0 merchant"
+    },
+    {
+      "rank": 2,
+      "name": "Pempek + Sambal bawang + Es jeruk",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 30500,
+      "suggestedPrice": 27500,
+      "detail": "Sambal bawang: 0 merchant; Es jeruk: 0 merchant"
+    },
+    {
+      "rank": 3,
+      "name": "Pempek + Sambal kacang + Es teh manis",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 28250,
+      "suggestedPrice": 25500,
+      "detail": "Sambal kacang: 0 merchant; Es teh manis: 0 merchant"
+    }
+  ],
+  "Tempe mendoan": [
+    {
+      "rank": 1,
+      "name": "Tempe mendoan + Es teh manis",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 21250,
+      "suggestedPrice": 19000,
+      "detail": "Es teh manis: 0 merchant"
+    },
+    {
+      "rank": 2,
+      "name": "Tempe mendoan + Sambal bawang + Es jeruk",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 26500,
+      "suggestedPrice": 24000,
+      "detail": "Sambal bawang: 0 merchant; Es jeruk: 0 merchant"
+    },
+    {
+      "rank": 3,
+      "name": "Tempe mendoan + Sambal kacang + Es teh manis",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 24250,
+      "suggestedPrice": 22000,
+      "detail": "Sambal kacang: 0 merchant; Es teh manis: 0 merchant"
+    }
+  ],
+  "Wonton": [
+    {
+      "rank": 1,
+      "name": "Wonton + Es teh manis",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 29950,
+      "suggestedPrice": 27000,
+      "detail": "Es teh manis: 0 merchant"
+    },
+    {
+      "rank": 2,
+      "name": "Wonton + Sambal bawang + Es jeruk",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 35200,
+      "suggestedPrice": 31500,
+      "detail": "Sambal bawang: 0 merchant; Es jeruk: 0 merchant"
+    },
+    {
+      "rank": 3,
+      "name": "Wonton + Sambal kacang + Es teh manis",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 32950,
+      "suggestedPrice": 29500,
+      "detail": "Sambal kacang: 0 merchant; Es teh manis: 0 merchant"
+    }
+  ],
+  "Bento cake": [
+    {
+      "rank": 1,
+      "name": "Bento cake + Kopi susu",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": null,
+      "suggestedPrice": null,
+      "detail": "Kopi susu: 0 merchant"
+    },
+    {
+      "rank": 2,
+      "name": "Bento cake + Kopi hitam",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": null,
+      "suggestedPrice": null,
+      "detail": "Kopi hitam: 0 merchant"
+    },
+    {
+      "rank": 3,
+      "name": "Bento cake + Es teh manis",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": null,
+      "suggestedPrice": null,
+      "detail": "Es teh manis: 0 merchant"
+    }
+  ],
+  "Bolu kukus": [
+    {
+      "rank": 1,
+      "name": "Bolu kukus + Kopi susu",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 25500,
+      "suggestedPrice": 23000,
+      "detail": "Kopi susu: 0 merchant"
+    },
+    {
+      "rank": 2,
+      "name": "Bolu kukus + Kopi hitam",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 26500,
+      "suggestedPrice": 24000,
+      "detail": "Kopi hitam: 0 merchant"
+    },
+    {
+      "rank": 3,
+      "name": "Bolu kukus + Es teh manis",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 14750,
+      "suggestedPrice": 13500,
+      "detail": "Es teh manis: 0 merchant"
+    }
+  ],
+  "Bomboloni": [
+    {
+      "rank": 1,
+      "name": "Bomboloni + Susu cokelat",
+      "proof": 1,
+      "basis": "Bukti lemah",
+      "normalPrice": 37500,
+      "suggestedPrice": 34000,
+      "detail": "Susu cokelat: 1 merchant"
+    },
+    {
+      "rank": 2,
+      "name": "Bomboloni + Kopi susu",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 31500,
+      "suggestedPrice": 28500,
+      "detail": "Kopi susu: 0 merchant"
+    },
+    {
+      "rank": 3,
+      "name": "Bomboloni + Kopi hitam",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 32500,
+      "suggestedPrice": 29000,
+      "detail": "Kopi hitam: 0 merchant"
+    }
+  ],
+  "Donat": [
+    {
+      "rank": 1,
+      "name": "Donat + Susu cokelat",
+      "proof": 1,
+      "basis": "Bukti lemah",
+      "normalPrice": 27400,
+      "suggestedPrice": 24500,
+      "detail": "Susu cokelat: 1 merchant"
+    },
+    {
+      "rank": 2,
+      "name": "Donat + Kopi susu",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 21400,
+      "suggestedPrice": 19500,
+      "detail": "Kopi susu: 0 merchant"
+    },
+    {
+      "rank": 3,
+      "name": "Donat + Kopi hitam",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 22400,
+      "suggestedPrice": 20000,
+      "detail": "Kopi hitam: 0 merchant"
+    }
+  ],
+  "Kroisan": [
+    {
+      "rank": 1,
+      "name": "Kroisan + Kopi susu",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 49500,
+      "suggestedPrice": 44500,
+      "detail": "Kopi susu: 0 merchant"
+    },
+    {
+      "rank": 2,
+      "name": "Kroisan + Kopi hitam",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 50500,
+      "suggestedPrice": 45500,
+      "detail": "Kopi hitam: 0 merchant"
+    },
+    {
+      "rank": 3,
+      "name": "Kroisan + Es teh manis",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 38750,
+      "suggestedPrice": 35000,
+      "detail": "Es teh manis: 0 merchant"
+    }
+  ],
+  "Kukis": [
+    {
+      "rank": 1,
+      "name": "Kukis + Kopi susu",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 37000,
+      "suggestedPrice": 33500,
+      "detail": "Kopi susu: 0 merchant"
+    },
+    {
+      "rank": 2,
+      "name": "Kukis + Kopi hitam",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 38000,
+      "suggestedPrice": 34000,
+      "detail": "Kopi hitam: 0 merchant"
+    },
+    {
+      "rank": 3,
+      "name": "Kukis + Es teh manis",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 26250,
+      "suggestedPrice": 23500,
+      "detail": "Es teh manis: 0 merchant"
+    }
+  ],
+  "Lapis legit": [
+    {
+      "rank": 1,
+      "name": "Lapis legit + Kopi susu",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 137950,
+      "suggestedPrice": 124000,
+      "detail": "Kopi susu: 0 merchant"
+    },
+    {
+      "rank": 2,
+      "name": "Lapis legit + Kopi hitam",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 138950,
+      "suggestedPrice": 125000,
+      "detail": "Kopi hitam: 0 merchant"
+    },
+    {
+      "rank": 3,
+      "name": "Lapis legit + Es teh manis",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 127200,
+      "suggestedPrice": 114500,
+      "detail": "Es teh manis: 0 merchant"
+    }
+  ],
+  "Martabak": [
+    {
+      "rank": 1,
+      "name": "Martabak + Kopi susu",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 79700,
+      "suggestedPrice": 71500,
+      "detail": "Kopi susu: 0 merchant"
+    },
+    {
+      "rank": 2,
+      "name": "Martabak + Kopi hitam",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 80700,
+      "suggestedPrice": 72500,
+      "detail": "Kopi hitam: 0 merchant"
+    },
+    {
+      "rank": 3,
+      "name": "Martabak + Es teh manis",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 68950,
+      "suggestedPrice": 62000,
+      "detail": "Es teh manis: 0 merchant"
+    }
+  ],
+  "Mille crepes": [
+    {
+      "rank": 1,
+      "name": "Mille crepes + Kopi susu",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 54000,
+      "suggestedPrice": 48500,
+      "detail": "Kopi susu: 0 merchant"
+    },
+    {
+      "rank": 2,
+      "name": "Mille crepes + Kopi hitam",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 55000,
+      "suggestedPrice": 49500,
+      "detail": "Kopi hitam: 0 merchant"
+    },
+    {
+      "rank": 3,
+      "name": "Mille crepes + Es teh manis",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 43250,
+      "suggestedPrice": 39000,
+      "detail": "Es teh manis: 0 merchant"
+    }
+  ],
+  "Moci": [
+    {
+      "rank": 1,
+      "name": "Moci + Kopi susu",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 42000,
+      "suggestedPrice": 38000,
+      "detail": "Kopi susu: 0 merchant"
+    },
+    {
+      "rank": 2,
+      "name": "Moci + Kopi hitam",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 43000,
+      "suggestedPrice": 38500,
+      "detail": "Kopi hitam: 0 merchant"
+    },
+    {
+      "rank": 3,
+      "name": "Moci + Es teh manis",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 31250,
+      "suggestedPrice": 28000,
+      "detail": "Es teh manis: 0 merchant"
+    }
+  ],
+  "Es krim": [
+    {
+      "rank": 1,
+      "name": "Es krim + Kukis",
+      "proof": 3,
+      "basis": "Data GoFood",
+      "normalPrice": 33000,
+      "suggestedPrice": 29500,
+      "detail": "Kukis: 3 merchant"
+    },
+    {
+      "rank": 2,
+      "name": "Es krim + Roti bakar",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 25000,
+      "suggestedPrice": 22500,
+      "detail": "Roti bakar: 0 merchant"
+    },
+    {
+      "rank": 3,
+      "name": "Es krim + Pisang goreng",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 29500,
+      "suggestedPrice": 26500,
+      "detail": "Pisang goreng: 0 merchant"
+    }
+  ],
+  "Es teler": [
+    {
+      "rank": 1,
+      "name": "Es teler + Kukis",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 35000,
+      "suggestedPrice": 31500,
+      "detail": "Kukis: 0 merchant"
+    },
+    {
+      "rank": 2,
+      "name": "Es teler + Roti bakar",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 27000,
+      "suggestedPrice": 24500,
+      "detail": "Roti bakar: 0 merchant"
+    },
+    {
+      "rank": 3,
+      "name": "Es teler + Pisang goreng",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 31500,
+      "suggestedPrice": 28500,
+      "detail": "Pisang goreng: 0 merchant"
+    }
+  ],
+  "Mango Sticky Rice": [
+    {
+      "rank": 1,
+      "name": "Mango Sticky Rice + Kukis",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": null,
+      "suggestedPrice": null,
+      "detail": "Kukis: 0 merchant"
+    },
+    {
+      "rank": 2,
+      "name": "Mango Sticky Rice + Roti bakar",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": null,
+      "suggestedPrice": null,
+      "detail": "Roti bakar: 0 merchant"
+    },
+    {
+      "rank": 3,
+      "name": "Mango Sticky Rice + Pisang goreng",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": null,
+      "suggestedPrice": null,
+      "detail": "Pisang goreng: 0 merchant"
+    }
+  ],
+  "Salad buah": [
+    {
+      "rank": 1,
+      "name": "Salad buah + Kukis",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 41400,
+      "suggestedPrice": 37500,
+      "detail": "Kukis: 0 merchant"
+    },
+    {
+      "rank": 2,
+      "name": "Salad buah + Roti bakar",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 33400,
+      "suggestedPrice": 30000,
+      "detail": "Roti bakar: 0 merchant"
+    },
+    {
+      "rank": 3,
+      "name": "Salad buah + Pisang goreng",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 37900,
+      "suggestedPrice": 34000,
+      "detail": "Pisang goreng: 0 merchant"
+    }
+  ],
+  "Air soda": [
+    {
+      "rank": 1,
+      "name": "Air soda + Kentang goreng",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 34500,
+      "suggestedPrice": 31000,
+      "detail": "Kentang goreng: 0 merchant"
+    },
+    {
+      "rank": 2,
+      "name": "Air soda + Roti bakar",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 30000,
+      "suggestedPrice": 27000,
+      "detail": "Roti bakar: 0 merchant"
+    },
+    {
+      "rank": 3,
+      "name": "Air soda + Dimsum",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 38000,
+      "suggestedPrice": 34000,
+      "detail": "Dimsum: 0 merchant"
+    }
+  ],
+  "Jus": [
+    {
+      "rank": 1,
+      "name": "Jus + Kentang goreng",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 31500,
+      "suggestedPrice": 28500,
+      "detail": "Kentang goreng: 0 merchant"
+    },
+    {
+      "rank": 2,
+      "name": "Jus + Roti bakar",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 27000,
+      "suggestedPrice": 24500,
+      "detail": "Roti bakar: 0 merchant"
+    },
+    {
+      "rank": 3,
+      "name": "Jus + Dimsum",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 35000,
+      "suggestedPrice": 31500,
+      "detail": "Dimsum: 0 merchant"
+    }
+  ],
+  "Smoothies": [
+    {
+      "rank": 1,
+      "name": "Smoothies + Kentang goreng",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 45000,
+      "suggestedPrice": 40500,
+      "detail": "Kentang goreng: 0 merchant"
+    },
+    {
+      "rank": 2,
+      "name": "Smoothies + Roti bakar",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 40500,
+      "suggestedPrice": 36500,
+      "detail": "Roti bakar: 0 merchant"
+    },
+    {
+      "rank": 3,
+      "name": "Smoothies + Dimsum",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 48500,
+      "suggestedPrice": 43500,
+      "detail": "Dimsum: 0 merchant"
+    }
+  ],
+  "Kopi": [
+    {
+      "rank": 1,
+      "name": "Kopi + Donat",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 23077,
+      "suggestedPrice": 21000,
+      "detail": "Donat: 0 merchant"
+    },
+    {
+      "rank": 2,
+      "name": "Kopi + Roti bakar",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 30677,
+      "suggestedPrice": 27500,
+      "detail": "Roti bakar: 0 merchant"
+    },
+    {
+      "rank": 3,
+      "name": "Kopi + Pisang goreng",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 35177,
+      "suggestedPrice": 31500,
+      "detail": "Pisang goreng: 0 merchant"
+    }
+  ],
+  "Kopi susu": [
+    {
+      "rank": 1,
+      "name": "Kopi susu + Kukis",
+      "proof": 1,
+      "basis": "Bukti lemah",
+      "normalPrice": 37000,
+      "suggestedPrice": 33500,
+      "detail": "Kukis: 1 merchant"
+    },
+    {
+      "rank": 2,
+      "name": "Kopi susu + Donat",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 21400,
+      "suggestedPrice": 19500,
+      "detail": "Donat: 0 merchant"
+    },
+    {
+      "rank": 3,
+      "name": "Kopi susu + Roti bakar",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 29000,
+      "suggestedPrice": 26000,
+      "detail": "Roti bakar: 0 merchant"
+    }
+  ],
+  "Matcha": [
+    {
+      "rank": 1,
+      "name": "Matcha + Donat",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 30400,
+      "suggestedPrice": 27500,
+      "detail": "Donat: 0 merchant"
+    },
+    {
+      "rank": 2,
+      "name": "Matcha + Roti bakar",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 38000,
+      "suggestedPrice": 34000,
+      "detail": "Roti bakar: 0 merchant"
+    },
+    {
+      "rank": 3,
+      "name": "Matcha + Pisang goreng",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 42500,
+      "suggestedPrice": 38000,
+      "detail": "Pisang goreng: 0 merchant"
+    }
+  ],
+  "Susu": [
+    {
+      "rank": 1,
+      "name": "Susu + Donat",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 12400,
+      "suggestedPrice": 11000,
+      "detail": "Donat: 0 merchant"
+    },
+    {
+      "rank": 2,
+      "name": "Susu + Roti bakar",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 20000,
+      "suggestedPrice": 18000,
+      "detail": "Roti bakar: 0 merchant"
+    },
+    {
+      "rank": 3,
+      "name": "Susu + Pisang goreng",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 24500,
+      "suggestedPrice": 22000,
+      "detail": "Pisang goreng: 0 merchant"
+    }
+  ],
+  "Susu cokelat": [
+    {
+      "rank": 1,
+      "name": "Susu cokelat + Donat",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 18900,
+      "suggestedPrice": 17000,
+      "detail": "Donat: 0 merchant"
+    },
+    {
+      "rank": 2,
+      "name": "Susu cokelat + Roti bakar",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 26500,
+      "suggestedPrice": 24000,
+      "detail": "Roti bakar: 0 merchant"
+    },
+    {
+      "rank": 3,
+      "name": "Susu cokelat + Pisang goreng",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 31000,
+      "suggestedPrice": 28000,
+      "detail": "Pisang goreng: 0 merchant"
+    }
+  ],
+  "Teh": [
+    {
+      "rank": 1,
+      "name": "Teh + Donat",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 11400,
+      "suggestedPrice": 10500,
+      "detail": "Donat: 0 merchant"
+    },
+    {
+      "rank": 2,
+      "name": "Teh + Roti bakar",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 19000,
+      "suggestedPrice": 17000,
+      "detail": "Roti bakar: 0 merchant"
+    },
+    {
+      "rank": 3,
+      "name": "Teh + Pisang goreng",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 23500,
+      "suggestedPrice": 21000,
+      "detail": "Pisang goreng: 0 merchant"
+    }
+  ],
+  "Teh Thailand": [
+    {
+      "rank": 1,
+      "name": "Teh Thailand + Donat",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 19400,
+      "suggestedPrice": 17500,
+      "detail": "Donat: 0 merchant"
+    },
+    {
+      "rank": 2,
+      "name": "Teh Thailand + Roti bakar",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 27000,
+      "suggestedPrice": 24500,
+      "detail": "Roti bakar: 0 merchant"
+    },
+    {
+      "rank": 3,
+      "name": "Teh Thailand + Pisang goreng",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 31500,
+      "suggestedPrice": 28500,
+      "detail": "Pisang goreng: 0 merchant"
+    }
+  ],
+  "Teh susu": [
+    {
+      "rank": 1,
+      "name": "Teh susu + Donat",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 25400,
+      "suggestedPrice": 23000,
+      "detail": "Donat: 0 merchant"
+    },
+    {
+      "rank": 2,
+      "name": "Teh susu + Roti bakar",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 33000,
+      "suggestedPrice": 29500,
+      "detail": "Roti bakar: 0 merchant"
+    },
+    {
+      "rank": 3,
+      "name": "Teh susu + Pisang goreng",
+      "proof": 0,
+      "basis": "Pertimbangan kuliner",
+      "normalPrice": 37500,
+      "suggestedPrice": 34000,
+      "detail": "Pisang goreng: 0 merchant"
+    }
+  ]
+}

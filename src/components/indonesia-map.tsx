@@ -7,7 +7,7 @@ const SCALE = 21.6450;
 const LON_0 = 95;
 const LAT_0 = 6.2;
 
-const CAPITALS: Record<string, readonly [number, number]> = {
+export const PROVINCE_COORDINATES: Record<string, readonly [number, number]> = {
   "Aceh": [5.55, 95.32],
   "Sumatera Utara": [3.59, 98.67],
   "Sumatera Barat": [-0.95, 100.35],
@@ -53,7 +53,7 @@ function project([lat, lon]: readonly [number, number]) {
 }
 
 export function IndonesiaMap({ selected, className }: { selected?: string; className?: string }) {
-  const active = selected ? CAPITALS[selected] : undefined;
+  const active = selected ? PROVINCE_COORDINATES[selected] : undefined;
   const point = active ? project(active) : null;
   return (
     <svg
@@ -64,7 +64,7 @@ export function IndonesiaMap({ selected, className }: { selected?: string; class
     >
       <path d={LAND} className="map-land" />
       <g className={point ? "map-capitals is-dimmed" : "map-capitals"}>
-        {Object.entries(CAPITALS).map(([name, coord]) => {
+        {Object.entries(PROVINCE_COORDINATES).map(([name, coord]) => {
           if (name === selected) return null;
           const { x, y } = project(coord);
           return <circle key={name} cx={x} cy={y} r={5} />;

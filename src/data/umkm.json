@@ -1,0 +1,58 @@
+{
+  "Sumatera Utara": {
+    "total": 4812,
+    "categories": {
+      "Minuman": 2716,
+      "Makanan Berat": 1277,
+      "Camilan": 819
+    }
+  },
+  "Kalimantan Tengah": {
+    "total": 497,
+    "categories": {
+      "Camilan": 68,
+      "Makanan Berat": 168,
+      "Minuman": 261
+    }
+  },
+  "Kalimantan Barat": {
+    "total": 247,
+    "categories": {
+      "Minuman": 120,
+      "Makanan Berat": 90,
+      "Camilan": 37
+    }
+  },
+  "Nusa Tenggara Timur": {
+    "total": 1179,
+    "categories": {
+      "Camilan": 628,
+      "Minuman": 225,
+      "Makanan Berat": 326
+    }
+  },
+  "Nusa Tenggara Barat": {
+    "total": 131,
+    "categories": {
+      "Camilan": 37,
+      "Minuman": 44,
+      "Makanan Berat": 50
+    }
+  },
+  "Bali": {
+    "total": 233,
+    "categories": {
+      "Makanan Berat": 120,
+      "Minuman": 58,
+      "Camilan": 55
+    }
+  },
+  "Jawa Timur": {
+    "total": 1109,
+    "categories": {
+      "Camilan": 433,
+      "Minuman": 364,
+      "Makanan Berat": 312
+    }
+  }
+}

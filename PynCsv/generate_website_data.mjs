@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { buildLabelers } from "./update_labels.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 
@@ -50,20 +51,11 @@ function number(value) {
   return Number.isFinite(parsed) ? parsed : null;
 }
 
-function interestScore(score) {
-  if (score >= 70) return "Growing";
-  if (score >= 55) return "Stable";
-  return "Low";
-}
-
-function competitionLevel(score) {
-  if (score == null) return "Unknown";
-  if (score >= 67) return "Low";
-  if (score >= 34) return "Moderate";
-  return "High";
-}
-
 const scoreRows = parseCsv(path.join(root, "PynCsv", "scoring_menu_provinsi.csv"));
+// Relative (tertile) labels — see update_labels.mjs.
+const labels = buildLabelers(scoreRows);
+const interestScore = labels.interest;
+const competitionLevel = labels.competition;
 const provinceData = {};
 
 for (const row of scoreRows) {
@@ -75,6 +67,7 @@ for (const row of scoreRows) {
     cost: number(row.HPP),
     sellPrice: number(row.Harga_Jual),
     margin: number(row.Gross_Margin),
+    dailyExpenditure: number(row.Pengeluaran_Harian),
     gnn: number(row.GNN_Score),
     interest: interestScore(number(row.GNN_Score)),
     competition: competitionLevel(number(row.Competition_Score)),
@@ -83,6 +76,7 @@ for (const row of scoreRows) {
     proxyIngredients: number(row.Bahan_Proxy),
     unknownIngredients: number(row.Bahan_Tanpa_Data),
     competitorCount: number(row.UMKM_Count),
+    affordabilityRatio: number(row.Affordability_Ratio),
     status: row.Data_Status,
     rank: number(row.Peringkat_Provinsi),
   });
@@ -171,12 +165,20 @@ const competitorOutput = {};
 for (const province of Object.keys(competitorData)) {
   competitorOutput[province] = {};
   for (const menu of Object.keys(competitorData[province])) {
-    competitorOutput[province][menu] =
-      competitorData[province][menu].size;
+    // share = UMKM offering this menu / all UMKM in the province (umkm.json total)
+    const count = competitorData[province][menu].size;
+    const total = umkmData[province]?.total;
+    competitorOutput[province][menu] = {
+      count,
+      share: total ? count / total : null,
+    };
   }
 }
 
-const dataDir = path.join(root, "src", "data");
+// Optional: `node generate_website_data.mjs <outDir>` writes elsewhere (for diffing).
+const dataDir = process.argv[2]
+  ? path.resolve(process.argv[2])
+  : path.join(root, "src", "data");
 fs.mkdirSync(dataDir, { recursive: true });
 fs.writeFileSync(
   path.join(dataDir, "scoring.json"),

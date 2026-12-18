@@ -407,6 +407,7 @@
   .combo-media img:first-child { grid-row: 1 / span 2; border-radius: 18px 6px 6px 18px; }
   .combo-media img:nth-child(2) { border-top-right-radius: 18px; }
   .combo-media img:nth-child(3) { border-bottom-right-radius: 18px; }
+  .combo-media img.combo-photo { grid-row: 1 / -1; grid-column: 1 / -1; border-radius: 18px; background: var(--sand); }
   .combo-index { position: absolute; bottom: 14px; left: 18px; z-index: 1; color: var(--paper); font-size: 56px; font-weight: 600; line-height: 1; letter-spacing: -0.05em; -webkit-text-stroke: 1.5px var(--navy); text-shadow: 0 2px 8px rgba(27, 38, 55, 0.65); pointer-events: none; }
   .combo-body { position: relative; z-index: 1; display: flex; flex: 1 0 auto; flex-direction: column; padding: 34px 24px 24px; }
   .combo-alt { color: var(--terracotta-ink); font-size: 12px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; }

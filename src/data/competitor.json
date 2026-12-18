@@ -1,347 +1,1340 @@
 {
   "Sumatera Utara": {
-    "Ayam geprek": 217,
-    "Bakso": 521,
-    "Bubur ayam": 5,
-    "Cilok": 8,
-    "Dimsum": 51,
-    "Donat": 6,
-    "Gado-gado": 216,
-    "Jus": 237,
-    "Kukis": 2,
-    "Lumpia": 49,
-    "Martabak": 148,
-    "Mi ayam": 217,
-    "Mi goreng": 217,
-    "Nasi goreng": 221,
-    "Nasi uduk": 211,
-    "Papeda": 4,
-    "Rawon": 211,
-    "Rendang": 1,
-    "Salad buah": 216,
-    "Seblak": 211,
-    "Siomay": 5,
-    "Smoothies": 2,
-    "Soto ayam": 211,
-    "Sushi": 2,
-    "Susu": 5,
-    "Teh": 483,
-    "Air soda": 949,
-    "Bakwan": 823,
-    "Bento cake": 373,
-    "Bolu kukus": 373,
-    "Bomboloni": 327,
-    "Capcai": 771,
-    "Ketoprak": 771,
-    "Kopi susu": 708,
-    "Kroisan": 362,
-    "Lapis legit": 135,
-    "Matcha": 480,
-    "Misoa": 630,
-    "Moci": 5,
-    "Opor ayam": 4,
-    "Susu cokelat": 9,
-    "Teh Thailand": 9,
-    "Teh susu": 648,
-    "Tempe mendoan": 823,
-    "Ayam bakar": 49,
-    "Bento": 18,
-    "Gudeg": 330,
-    "Hamburger": 103,
-    "Kopi": 526,
-    "Nasi Padang": 1,
-    "Nasi lemak": 330,
-    "Piza": 2,
-    "Sate maranggi": 7,
-    "Soto Betawi": 57,
-    "Wonton": 51
+    "Ayam geprek": {
+      "count": 217,
+      "share": 0.04509559434746467
+    },
+    "Bakso": {
+      "count": 521,
+      "share": 0.10827098919368246
+    },
+    "Bubur ayam": {
+      "count": 5,
+      "share": 0.0010390689941812137
+    },
+    "Cilok": {
+      "count": 8,
+      "share": 0.0016625103906899418
+    },
+    "Dimsum": {
+      "count": 51,
+      "share": 0.01059850374064838
+    },
+    "Donat": {
+      "count": 6,
+      "share": 0.0012468827930174563
+    },
+    "Gado-gado": {
+      "count": 216,
+      "share": 0.04488778054862843
+    },
+    "Jus": {
+      "count": 237,
+      "share": 0.049251870324189526
+    },
+    "Kukis": {
+      "count": 2,
+      "share": 0.00041562759767248546
+    },
+    "Lumpia": {
+      "count": 49,
+      "share": 0.010182876142975894
+    },
+    "Martabak": {
+      "count": 148,
+      "share": 0.030756442227763924
+    },
+    "Mi ayam": {
+      "count": 217,
+      "share": 0.04509559434746467
+    },
+    "Mi goreng": {
+      "count": 217,
+      "share": 0.04509559434746467
+    },
+    "Nasi goreng": {
+      "count": 221,
+      "share": 0.04592684954280964
+    },
+    "Nasi uduk": {
+      "count": 211,
+      "share": 0.043848711554447216
+    },
+    "Papeda": {
+      "count": 4,
+      "share": 0.0008312551953449709
+    },
+    "Rawon": {
+      "count": 211,
+      "share": 0.043848711554447216
+    },
+    "Rendang": {
+      "count": 1,
+      "share": 0.00020781379883624273
+    },
+    "Salad buah": {
+      "count": 216,
+      "share": 0.04488778054862843
+    },
+    "Seblak": {
+      "count": 211,
+      "share": 0.043848711554447216
+    },
+    "Siomay": {
+      "count": 5,
+      "share": 0.0010390689941812137
+    },
+    "Smoothies": {
+      "count": 2,
+      "share": 0.00041562759767248546
+    },
+    "Soto ayam": {
+      "count": 211,
+      "share": 0.043848711554447216
+    },
+    "Sushi": {
+      "count": 2,
+      "share": 0.00041562759767248546
+    },
+    "Susu": {
+      "count": 5,
+      "share": 0.0010390689941812137
+    },
+    "Teh": {
+      "count": 483,
+      "share": 0.10037406483790523
+    },
+    "Air soda": {
+      "count": 949,
+      "share": 0.19721529509559435
+    },
+    "Bakwan": {
+      "count": 823,
+      "share": 0.17103075644222776
+    },
+    "Bento cake": {
+      "count": 373,
+      "share": 0.07751454696591854
+    },
+    "Bolu kukus": {
+      "count": 373,
+      "share": 0.07751454696591854
+    },
+    "Bomboloni": {
+      "count": 327,
+      "share": 0.06795511221945137
+    },
+    "Capcai": {
+      "count": 771,
+      "share": 0.16022443890274315
+    },
+    "Ketoprak": {
+      "count": 771,
+      "share": 0.16022443890274315
+    },
+    "Kopi susu": {
+      "count": 708,
+      "share": 0.14713216957605985
+    },
+    "Kroisan": {
+      "count": 362,
+      "share": 0.07522859517871987
+    },
+    "Lapis legit": {
+      "count": 135,
+      "share": 0.02805486284289277
+    },
+    "Matcha": {
+      "count": 480,
+      "share": 0.09975062344139651
+    },
+    "Misoa": {
+      "count": 630,
+      "share": 0.13092269326683292
+    },
+    "Moci": {
+      "count": 5,
+      "share": 0.0010390689941812137
+    },
+    "Opor ayam": {
+      "count": 4,
+      "share": 0.0008312551953449709
+    },
+    "Susu cokelat": {
+      "count": 9,
+      "share": 0.0018703241895261845
+    },
+    "Teh Thailand": {
+      "count": 9,
+      "share": 0.0018703241895261845
+    },
+    "Teh susu": {
+      "count": 648,
+      "share": 0.13466334164588528
+    },
+    "Tempe mendoan": {
+      "count": 823,
+      "share": 0.17103075644222776
+    },
+    "Ayam bakar": {
+      "count": 49,
+      "share": 0.010182876142975894
+    },
+    "Bento": {
+      "count": 18,
+      "share": 0.003740648379052369
+    },
+    "Gudeg": {
+      "count": 330,
+      "share": 0.0685785536159601
+    },
+    "Hamburger": {
+      "count": 103,
+      "share": 0.021404821280133
+    },
+    "Kopi": {
+      "count": 526,
+      "share": 0.10931005818786367
+    },
+    "Nasi Padang": {
+      "count": 1,
+      "share": 0.00020781379883624273
+    },
+    "Nasi lemak": {
+      "count": 330,
+      "share": 0.0685785536159601
+    },
+    "Piza": {
+      "count": 2,
+      "share": 0.00041562759767248546
+    },
+    "Sate maranggi": {
+      "count": 7,
+      "share": 0.0014546965918536992
+    },
+    "Soto Betawi": {
+      "count": 57,
+      "share": 0.011845386533665835
+    },
+    "Wonton": {
+      "count": 51,
+      "share": 0.01059850374064838
+    }
   },
   "Kalimantan Tengah": {
-    "Ayam geprek": 204,
-    "Bakso": 244,
-    "Bubur ayam": 4,
-    "Cilok": 62,
-    "Dimsum": 125,
-    "Donat": 19,
-    "Es krim": 3,
-    "Gado-gado": 173,
-    "Jus": 148,
-    "Lumpia": 122,
-    "Martabak": 16,
-    "Mi ayam": 223,
-    "Mi goreng": 51,
-    "Nasi goreng": 56,
-    "Nasi uduk": 51,
-    "Pempek": 2,
-    "Rawon": 51,
-    "Rendang": 11,
-    "Salad buah": 55,
-    "Seblak": 173,
-    "Siomay": 7,
-    "Smoothies": 1,
-    "Soto ayam": 173,
-    "Sushi": 1,
-    "Teh": 94,
-    "Air soda": 377,
-    "Bakwan": 252,
-    "Bento cake": 236,
-    "Bolu kukus": 236,
-    "Bomboloni": 117,
-    "Capcai": 356,
-    "Ketoprak": 356,
-    "Kopi susu": 234,
-    "Kroisan": 91,
-    "Lapis legit": 11,
-    "Matcha": 53,
-    "Misoa": 231,
-    "Susu cokelat": 58,
-    "Teh Thailand": 57,
-    "Teh susu": 220,
-    "Tempe mendoan": 252,
-    "Ayam bakar": 124,
-    "Gudeg": 175,
-    "Hamburger": 3,
-    "Kopi": 172,
-    "Nasi lemak": 175,
-    "Piza": 28,
-    "Soto Betawi": 126,
-    "Wonton": 122
+    "Ayam geprek": {
+      "count": 204,
+      "share": 0.4104627766599598
+    },
+    "Bakso": {
+      "count": 244,
+      "share": 0.4909456740442656
+    },
+    "Bubur ayam": {
+      "count": 4,
+      "share": 0.008048289738430584
+    },
+    "Cilok": {
+      "count": 62,
+      "share": 0.12474849094567404
+    },
+    "Dimsum": {
+      "count": 125,
+      "share": 0.2515090543259557
+    },
+    "Donat": {
+      "count": 19,
+      "share": 0.03822937625754527
+    },
+    "Es krim": {
+      "count": 3,
+      "share": 0.006036217303822937
+    },
+    "Gado-gado": {
+      "count": 173,
+      "share": 0.34808853118712274
+    },
+    "Jus": {
+      "count": 148,
+      "share": 0.2977867203219316
+    },
+    "Lumpia": {
+      "count": 122,
+      "share": 0.2454728370221328
+    },
+    "Martabak": {
+      "count": 16,
+      "share": 0.03219315895372234
+    },
+    "Mi ayam": {
+      "count": 223,
+      "share": 0.448692152917505
+    },
+    "Mi goreng": {
+      "count": 51,
+      "share": 0.10261569416498995
+    },
+    "Nasi goreng": {
+      "count": 56,
+      "share": 0.11267605633802817
+    },
+    "Nasi uduk": {
+      "count": 51,
+      "share": 0.10261569416498995
+    },
+    "Pempek": {
+      "count": 2,
+      "share": 0.004024144869215292
+    },
+    "Rawon": {
+      "count": 51,
+      "share": 0.10261569416498995
+    },
+    "Rendang": {
+      "count": 11,
+      "share": 0.022132796780684104
+    },
+    "Salad buah": {
+      "count": 55,
+      "share": 0.11066398390342053
+    },
+    "Seblak": {
+      "count": 173,
+      "share": 0.34808853118712274
+    },
+    "Siomay": {
+      "count": 7,
+      "share": 0.014084507042253521
+    },
+    "Smoothies": {
+      "count": 1,
+      "share": 0.002012072434607646
+    },
+    "Soto ayam": {
+      "count": 173,
+      "share": 0.34808853118712274
+    },
+    "Sushi": {
+      "count": 1,
+      "share": 0.002012072434607646
+    },
+    "Teh": {
+      "count": 94,
+      "share": 0.1891348088531187
+    },
+    "Air soda": {
+      "count": 377,
+      "share": 0.7585513078470825
+    },
+    "Bakwan": {
+      "count": 252,
+      "share": 0.5070422535211268
+    },
+    "Bento cake": {
+      "count": 236,
+      "share": 0.47484909456740443
+    },
+    "Bolu kukus": {
+      "count": 236,
+      "share": 0.47484909456740443
+    },
+    "Bomboloni": {
+      "count": 117,
+      "share": 0.23541247484909456
+    },
+    "Capcai": {
+      "count": 356,
+      "share": 0.716297786720322
+    },
+    "Ketoprak": {
+      "count": 356,
+      "share": 0.716297786720322
+    },
+    "Kopi susu": {
+      "count": 234,
+      "share": 0.4708249496981891
+    },
+    "Kroisan": {
+      "count": 91,
+      "share": 0.18309859154929578
+    },
+    "Lapis legit": {
+      "count": 11,
+      "share": 0.022132796780684104
+    },
+    "Matcha": {
+      "count": 53,
+      "share": 0.10663983903420524
+    },
+    "Misoa": {
+      "count": 231,
+      "share": 0.4647887323943662
+    },
+    "Susu cokelat": {
+      "count": 58,
+      "share": 0.11670020120724346
+    },
+    "Teh Thailand": {
+      "count": 57,
+      "share": 0.11468812877263582
+    },
+    "Teh susu": {
+      "count": 220,
+      "share": 0.4426559356136821
+    },
+    "Tempe mendoan": {
+      "count": 252,
+      "share": 0.5070422535211268
+    },
+    "Ayam bakar": {
+      "count": 124,
+      "share": 0.24949698189134809
+    },
+    "Gudeg": {
+      "count": 175,
+      "share": 0.352112676056338
+    },
+    "Hamburger": {
+      "count": 3,
+      "share": 0.006036217303822937
+    },
+    "Kopi": {
+      "count": 172,
+      "share": 0.3460764587525151
+    },
+    "Nasi lemak": {
+      "count": 175,
+      "share": 0.352112676056338
+    },
+    "Piza": {
+      "count": 28,
+      "share": 0.056338028169014086
+    },
+    "Soto Betawi": {
+      "count": 126,
+      "share": 0.2535211267605634
+    },
+    "Wonton": {
+      "count": 122,
+      "share": 0.2454728370221328
+    }
   },
   "Kalimantan Barat": {
-    "Ayam geprek": 18,
-    "Bakso": 82,
-    "Bubur ayam": 3,
-    "Cilok": 28,
-    "Dimsum": 13,
-    "Donat": 17,
-    "Es krim": 4,
-    "Es teler": 3,
-    "Gado-gado": 60,
-    "Jus": 50,
-    "Kukis": 15,
-    "Lumpia": 13,
-    "Martabak": 37,
-    "Mi ayam": 41,
-    "Mi goreng": 24,
-    "Nasi goreng": 58,
-    "Nasi uduk": 39,
-    "Rawon": 12,
-    "Rendang": 3,
-    "Salad buah": 11,
-    "Seblak": 13,
-    "Siomay": 34,
-    "Soto ayam": 13,
-    "Susu": 58,
-    "Teh": 18,
-    "Air soda": 185,
-    "Bakwan": 86,
-    "Bento cake": 122,
-    "Bolu kukus": 122,
-    "Bomboloni": 37,
-    "Capcai": 116,
-    "Ketoprak": 115,
-    "Kopi susu": 64,
-    "Kroisan": 105,
-    "Lapis legit": 3,
-    "Matcha": 16,
-    "Misoa": 60,
-    "Opor ayam": 1,
-    "Susu cokelat": 9,
-    "Teh Thailand": 9,
-    "Teh susu": 41,
-    "Tempe mendoan": 86,
-    "Ayam bakar": 13,
-    "Gudeg": 34,
-    "Kopi": 32,
-    "Nasi lemak": 34,
-    "Soto Betawi": 16,
-    "Wonton": 13
+    "Ayam geprek": {
+      "count": 18,
+      "share": 0.0728744939271255
+    },
+    "Bakso": {
+      "count": 82,
+      "share": 0.3319838056680162
+    },
+    "Bubur ayam": {
+      "count": 3,
+      "share": 0.012145748987854251
+    },
+    "Cilok": {
+      "count": 28,
+      "share": 0.11336032388663968
+    },
+    "Dimsum": {
+      "count": 13,
+      "share": 0.05263157894736842
+    },
+    "Donat": {
+      "count": 17,
+      "share": 0.06882591093117409
+    },
+    "Es krim": {
+      "count": 4,
+      "share": 0.016194331983805668
+    },
+    "Es teler": {
+      "count": 3,
+      "share": 0.012145748987854251
+    },
+    "Gado-gado": {
+      "count": 60,
+      "share": 0.242914979757085
+    },
+    "Jus": {
+      "count": 50,
+      "share": 0.20242914979757085
+    },
+    "Kukis": {
+      "count": 15,
+      "share": 0.06072874493927125
+    },
+    "Lumpia": {
+      "count": 13,
+      "share": 0.05263157894736842
+    },
+    "Martabak": {
+      "count": 37,
+      "share": 0.14979757085020243
+    },
+    "Mi ayam": {
+      "count": 41,
+      "share": 0.1659919028340081
+    },
+    "Mi goreng": {
+      "count": 24,
+      "share": 0.09716599190283401
+    },
+    "Nasi goreng": {
+      "count": 58,
+      "share": 0.23481781376518218
+    },
+    "Nasi uduk": {
+      "count": 39,
+      "share": 0.15789473684210525
+    },
+    "Rawon": {
+      "count": 12,
+      "share": 0.048582995951417005
+    },
+    "Rendang": {
+      "count": 3,
+      "share": 0.012145748987854251
+    },
+    "Salad buah": {
+      "count": 11,
+      "share": 0.044534412955465584
+    },
+    "Seblak": {
+      "count": 13,
+      "share": 0.05263157894736842
+    },
+    "Siomay": {
+      "count": 34,
+      "share": 0.13765182186234817
+    },
+    "Soto ayam": {
+      "count": 13,
+      "share": 0.05263157894736842
+    },
+    "Susu": {
+      "count": 58,
+      "share": 0.23481781376518218
+    },
+    "Teh": {
+      "count": 18,
+      "share": 0.0728744939271255
+    },
+    "Air soda": {
+      "count": 185,
+      "share": 0.7489878542510121
+    },
+    "Bakwan": {
+      "count": 86,
+      "share": 0.3481781376518219
+    },
+    "Bento cake": {
+      "count": 122,
+      "share": 0.4939271255060729
+    },
+    "Bolu kukus": {
+      "count": 122,
+      "share": 0.4939271255060729
+    },
+    "Bomboloni": {
+      "count": 37,
+      "share": 0.14979757085020243
+    },
+    "Capcai": {
+      "count": 116,
+      "share": 0.46963562753036436
+    },
+    "Ketoprak": {
+      "count": 115,
+      "share": 0.46558704453441296
+    },
+    "Kopi susu": {
+      "count": 64,
+      "share": 0.2591093117408907
+    },
+    "Kroisan": {
+      "count": 105,
+      "share": 0.4251012145748988
+    },
+    "Lapis legit": {
+      "count": 3,
+      "share": 0.012145748987854251
+    },
+    "Matcha": {
+      "count": 16,
+      "share": 0.06477732793522267
+    },
+    "Misoa": {
+      "count": 60,
+      "share": 0.242914979757085
+    },
+    "Opor ayam": {
+      "count": 1,
+      "share": 0.004048582995951417
+    },
+    "Susu cokelat": {
+      "count": 9,
+      "share": 0.03643724696356275
+    },
+    "Teh Thailand": {
+      "count": 9,
+      "share": 0.03643724696356275
+    },
+    "Teh susu": {
+      "count": 41,
+      "share": 0.1659919028340081
+    },
+    "Tempe mendoan": {
+      "count": 86,
+      "share": 0.3481781376518219
+    },
+    "Ayam bakar": {
+      "count": 13,
+      "share": 0.05263157894736842
+    },
+    "Gudeg": {
+      "count": 34,
+      "share": 0.13765182186234817
+    },
+    "Kopi": {
+      "count": 32,
+      "share": 0.12955465587044535
+    },
+    "Nasi lemak": {
+      "count": 34,
+      "share": 0.13765182186234817
+    },
+    "Soto Betawi": {
+      "count": 16,
+      "share": 0.06477732793522267
+    },
+    "Wonton": {
+      "count": 13,
+      "share": 0.05263157894736842
+    }
   },
   "Nusa Tenggara Timur": {
-    "Ayam geprek": 30,
-    "Bakso": 33,
-    "Bubur ayam": 22,
-    "Cilok": 3,
-    "Dimsum": 8,
-    "Gado-gado": 10,
-    "Jus": 8,
-    "Lumpia": 8,
-    "Martabak": 2,
-    "Mi ayam": 12,
-    "Mi goreng": 2,
-    "Nasi goreng": 24,
-    "Salad buah": 22,
-    "Seblak": 8,
-    "Siomay": 22,
-    "Soto ayam": 8,
-    "Susu": 4,
-    "Air soda": 65,
-    "Bakwan": 16,
-    "Bento cake": 59,
-    "Bolu kukus": 59,
-    "Bomboloni": 25,
-    "Capcai": 77,
-    "Ketoprak": 77,
-    "Kopi susu": 34,
-    "Kroisan": 40,
-    "Lapis legit": 22,
-    "Misoa": 34,
-    "Teh susu": 14,
-    "Tempe mendoan": 16,
-    "Ayam bakar": 8,
-    "Gudeg": 52,
-    "Kopi": 34,
-    "Nasi lemak": 52,
-    "Soto Betawi": 30,
-    "Wonton": 8
+    "Ayam geprek": {
+      "count": 30,
+      "share": 0.02544529262086514
+    },
+    "Bakso": {
+      "count": 33,
+      "share": 0.027989821882951654
+    },
+    "Bubur ayam": {
+      "count": 22,
+      "share": 0.018659881255301103
+    },
+    "Cilok": {
+      "count": 3,
+      "share": 0.002544529262086514
+    },
+    "Dimsum": {
+      "count": 8,
+      "share": 0.006785411365564037
+    },
+    "Gado-gado": {
+      "count": 10,
+      "share": 0.008481764206955046
+    },
+    "Jus": {
+      "count": 8,
+      "share": 0.006785411365564037
+    },
+    "Lumpia": {
+      "count": 8,
+      "share": 0.006785411365564037
+    },
+    "Martabak": {
+      "count": 2,
+      "share": 0.0016963528413910093
+    },
+    "Mi ayam": {
+      "count": 12,
+      "share": 0.010178117048346057
+    },
+    "Mi goreng": {
+      "count": 2,
+      "share": 0.0016963528413910093
+    },
+    "Nasi goreng": {
+      "count": 24,
+      "share": 0.020356234096692113
+    },
+    "Salad buah": {
+      "count": 22,
+      "share": 0.018659881255301103
+    },
+    "Seblak": {
+      "count": 8,
+      "share": 0.006785411365564037
+    },
+    "Siomay": {
+      "count": 22,
+      "share": 0.018659881255301103
+    },
+    "Soto ayam": {
+      "count": 8,
+      "share": 0.006785411365564037
+    },
+    "Susu": {
+      "count": 4,
+      "share": 0.0033927056827820186
+    },
+    "Air soda": {
+      "count": 65,
+      "share": 0.0551314673452078
+    },
+    "Bakwan": {
+      "count": 16,
+      "share": 0.013570822731128074
+    },
+    "Bento cake": {
+      "count": 59,
+      "share": 0.05004240882103478
+    },
+    "Bolu kukus": {
+      "count": 59,
+      "share": 0.05004240882103478
+    },
+    "Bomboloni": {
+      "count": 25,
+      "share": 0.021204410517387615
+    },
+    "Capcai": {
+      "count": 77,
+      "share": 0.06530958439355386
+    },
+    "Ketoprak": {
+      "count": 77,
+      "share": 0.06530958439355386
+    },
+    "Kopi susu": {
+      "count": 34,
+      "share": 0.02883799830364716
+    },
+    "Kroisan": {
+      "count": 40,
+      "share": 0.033927056827820185
+    },
+    "Lapis legit": {
+      "count": 22,
+      "share": 0.018659881255301103
+    },
+    "Misoa": {
+      "count": 34,
+      "share": 0.02883799830364716
+    },
+    "Teh susu": {
+      "count": 14,
+      "share": 0.011874469889737066
+    },
+    "Tempe mendoan": {
+      "count": 16,
+      "share": 0.013570822731128074
+    },
+    "Ayam bakar": {
+      "count": 8,
+      "share": 0.006785411365564037
+    },
+    "Gudeg": {
+      "count": 52,
+      "share": 0.04410517387616624
+    },
+    "Kopi": {
+      "count": 34,
+      "share": 0.02883799830364716
+    },
+    "Nasi lemak": {
+      "count": 52,
+      "share": 0.04410517387616624
+    },
+    "Soto Betawi": {
+      "count": 30,
+      "share": 0.02544529262086514
+    },
+    "Wonton": {
+      "count": 8,
+      "share": 0.006785411365564037
+    }
   },
   "Nusa Tenggara Barat": {
-    "Ayam geprek": 31,
-    "Bakso": 43,
-    "Bubur ayam": 19,
-    "Cilok": 10,
-    "Dimsum": 9,
-    "Donat": 7,
-    "Gado-gado": 16,
-    "Jus": 37,
-    "Lumpia": 9,
-    "Martabak": 3,
-    "Mi ayam": 23,
-    "Mi goreng": 7,
-    "Nasi goreng": 22,
-    "Nasi uduk": 4,
-    "Rawon": 5,
-    "Salad buah": 19,
-    "Seblak": 13,
-    "Siomay": 19,
-    "Soto ayam": 13,
-    "Susu": 8,
-    "Teh": 4,
-    "Air soda": 70,
-    "Bakwan": 36,
-    "Bento cake": 62,
-    "Bolu kukus": 62,
-    "Bomboloni": 40,
-    "Capcai": 64,
-    "Ketoprak": 63,
-    "Kopi susu": 53,
-    "Kroisan": 50,
-    "Lapis legit": 20,
-    "Matcha": 4,
-    "Misoa": 41,
-    "Opor ayam": 1,
-    "Susu cokelat": 1,
-    "Teh Thailand": 1,
-    "Teh susu": 28,
-    "Tempe mendoan": 36,
-    "Ayam bakar": 9,
-    "Bento": 3,
-    "Gudeg": 37,
-    "Hamburger": 1,
-    "Kopi": 41,
-    "Mille crepes": 9,
-    "Nasi lemak": 37,
-    "Soto Betawi": 28,
-    "Wonton": 9
+    "Ayam geprek": {
+      "count": 31,
+      "share": 0.2366412213740458
+    },
+    "Bakso": {
+      "count": 43,
+      "share": 0.3282442748091603
+    },
+    "Bubur ayam": {
+      "count": 19,
+      "share": 0.1450381679389313
+    },
+    "Cilok": {
+      "count": 10,
+      "share": 0.07633587786259542
+    },
+    "Dimsum": {
+      "count": 9,
+      "share": 0.06870229007633588
+    },
+    "Donat": {
+      "count": 7,
+      "share": 0.05343511450381679
+    },
+    "Gado-gado": {
+      "count": 16,
+      "share": 0.12213740458015267
+    },
+    "Jus": {
+      "count": 37,
+      "share": 0.2824427480916031
+    },
+    "Lumpia": {
+      "count": 9,
+      "share": 0.06870229007633588
+    },
+    "Martabak": {
+      "count": 3,
+      "share": 0.022900763358778626
+    },
+    "Mi ayam": {
+      "count": 23,
+      "share": 0.17557251908396945
+    },
+    "Mi goreng": {
+      "count": 7,
+      "share": 0.05343511450381679
+    },
+    "Nasi goreng": {
+      "count": 22,
+      "share": 0.16793893129770993
+    },
+    "Nasi uduk": {
+      "count": 4,
+      "share": 0.030534351145038167
+    },
+    "Rawon": {
+      "count": 5,
+      "share": 0.03816793893129771
+    },
+    "Salad buah": {
+      "count": 19,
+      "share": 0.1450381679389313
+    },
+    "Seblak": {
+      "count": 13,
+      "share": 0.09923664122137404
+    },
+    "Siomay": {
+      "count": 19,
+      "share": 0.1450381679389313
+    },
+    "Soto ayam": {
+      "count": 13,
+      "share": 0.09923664122137404
+    },
+    "Susu": {
+      "count": 8,
+      "share": 0.061068702290076333
+    },
+    "Teh": {
+      "count": 4,
+      "share": 0.030534351145038167
+    },
+    "Air soda": {
+      "count": 70,
+      "share": 0.5343511450381679
+    },
+    "Bakwan": {
+      "count": 36,
+      "share": 0.2748091603053435
+    },
+    "Bento cake": {
+      "count": 62,
+      "share": 0.4732824427480916
+    },
+    "Bolu kukus": {
+      "count": 62,
+      "share": 0.4732824427480916
+    },
+    "Bomboloni": {
+      "count": 40,
+      "share": 0.3053435114503817
+    },
+    "Capcai": {
+      "count": 64,
+      "share": 0.48854961832061067
+    },
+    "Ketoprak": {
+      "count": 63,
+      "share": 0.48091603053435117
+    },
+    "Kopi susu": {
+      "count": 53,
+      "share": 0.40458015267175573
+    },
+    "Kroisan": {
+      "count": 50,
+      "share": 0.3816793893129771
+    },
+    "Lapis legit": {
+      "count": 20,
+      "share": 0.15267175572519084
+    },
+    "Matcha": {
+      "count": 4,
+      "share": 0.030534351145038167
+    },
+    "Misoa": {
+      "count": 41,
+      "share": 0.31297709923664124
+    },
+    "Opor ayam": {
+      "count": 1,
+      "share": 0.007633587786259542
+    },
+    "Susu cokelat": {
+      "count": 1,
+      "share": 0.007633587786259542
+    },
+    "Teh Thailand": {
+      "count": 1,
+      "share": 0.007633587786259542
+    },
+    "Teh susu": {
+      "count": 28,
+      "share": 0.21374045801526717
+    },
+    "Tempe mendoan": {
+      "count": 36,
+      "share": 0.2748091603053435
+    },
+    "Ayam bakar": {
+      "count": 9,
+      "share": 0.06870229007633588
+    },
+    "Bento": {
+      "count": 3,
+      "share": 0.022900763358778626
+    },
+    "Gudeg": {
+      "count": 37,
+      "share": 0.2824427480916031
+    },
+    "Hamburger": {
+      "count": 1,
+      "share": 0.007633587786259542
+    },
+    "Kopi": {
+      "count": 41,
+      "share": 0.31297709923664124
+    },
+    "Mille crepes": {
+      "count": 9,
+      "share": 0.06870229007633588
+    },
+    "Nasi lemak": {
+      "count": 37,
+      "share": 0.2824427480916031
+    },
+    "Soto Betawi": {
+      "count": 28,
+      "share": 0.21374045801526717
+    },
+    "Wonton": {
+      "count": 9,
+      "share": 0.06870229007633588
+    }
   },
   "Bali": {
-    "Ayam geprek": 75,
-    "Bakso": 77,
-    "Bubur ayam": 29,
-    "Dimsum": 53,
-    "Donat": 29,
-    "Es teler": 18,
-    "Gado-gado": 46,
-    "Jus": 22,
-    "Mango Sticky Rice": 18,
-    "Lumpia": 44,
-    "Martabak": 1,
-    "Mi ayam": 46,
-    "Mi goreng": 2,
-    "Nasi goreng": 31,
-    "Nasi uduk": 2,
-    "Papeda": 1,
-    "Rawon": 4,
-    "Salad buah": 31,
-    "Seblak": 46,
-    "Siomay": 30,
-    "Smoothies": 9,
-    "Soto ayam": 46,
-    "Sushi": 9,
-    "Susu": 1,
-    "Teh": 2,
-    "Air soda": 121,
-    "Bakwan": 66,
-    "Bento cake": 133,
-    "Bolu kukus": 133,
-    "Bomboloni": 62,
-    "Capcai": 163,
-    "Ketoprak": 141,
-    "Kopi susu": 101,
-    "Kroisan": 73,
-    "Lapis legit": 29,
-    "Matcha": 2,
-    "Misoa": 78,
-    "Moci": 34,
-    "Susu cokelat": 3,
-    "Teh Thailand": 3,
-    "Teh susu": 72,
-    "Tempe mendoan": 66,
-    "Ayam bakar": 44,
-    "Gudeg": 98,
-    "Hamburger": 27,
-    "Kopi": 91,
-    "Nasi lemak": 98,
-    "Piza": 37,
-    "Soto Betawi": 73,
-    "Wonton": 53
+    "Ayam geprek": {
+      "count": 75,
+      "share": 0.3218884120171674
+    },
+    "Bakso": {
+      "count": 77,
+      "share": 0.33047210300429186
+    },
+    "Bubur ayam": {
+      "count": 29,
+      "share": 0.12446351931330472
+    },
+    "Dimsum": {
+      "count": 53,
+      "share": 0.22746781115879827
+    },
+    "Donat": {
+      "count": 29,
+      "share": 0.12446351931330472
+    },
+    "Es teler": {
+      "count": 18,
+      "share": 0.07725321888412018
+    },
+    "Gado-gado": {
+      "count": 46,
+      "share": 0.19742489270386265
+    },
+    "Jus": {
+      "count": 22,
+      "share": 0.0944206008583691
+    },
+    "Mango Sticky Rice": {
+      "count": 18,
+      "share": 0.07725321888412018
+    },
+    "Lumpia": {
+      "count": 44,
+      "share": 0.1888412017167382
+    },
+    "Martabak": {
+      "count": 1,
+      "share": 0.004291845493562232
+    },
+    "Mi ayam": {
+      "count": 46,
+      "share": 0.19742489270386265
+    },
+    "Mi goreng": {
+      "count": 2,
+      "share": 0.008583690987124463
+    },
+    "Nasi goreng": {
+      "count": 31,
+      "share": 0.13304721030042918
+    },
+    "Nasi uduk": {
+      "count": 2,
+      "share": 0.008583690987124463
+    },
+    "Papeda": {
+      "count": 1,
+      "share": 0.004291845493562232
+    },
+    "Rawon": {
+      "count": 4,
+      "share": 0.017167381974248927
+    },
+    "Salad buah": {
+      "count": 31,
+      "share": 0.13304721030042918
+    },
+    "Seblak": {
+      "count": 46,
+      "share": 0.19742489270386265
+    },
+    "Siomay": {
+      "count": 30,
+      "share": 0.12875536480686695
+    },
+    "Smoothies": {
+      "count": 9,
+      "share": 0.03862660944206009
+    },
+    "Soto ayam": {
+      "count": 46,
+      "share": 0.19742489270386265
+    },
+    "Sushi": {
+      "count": 9,
+      "share": 0.03862660944206009
+    },
+    "Susu": {
+      "count": 1,
+      "share": 0.004291845493562232
+    },
+    "Teh": {
+      "count": 2,
+      "share": 0.008583690987124463
+    },
+    "Air soda": {
+      "count": 121,
+      "share": 0.51931330472103
+    },
+    "Bakwan": {
+      "count": 66,
+      "share": 0.2832618025751073
+    },
+    "Bento cake": {
+      "count": 133,
+      "share": 0.5708154506437768
+    },
+    "Bolu kukus": {
+      "count": 133,
+      "share": 0.5708154506437768
+    },
+    "Bomboloni": {
+      "count": 62,
+      "share": 0.26609442060085836
+    },
+    "Capcai": {
+      "count": 163,
+      "share": 0.6995708154506438
+    },
+    "Ketoprak": {
+      "count": 141,
+      "share": 0.6051502145922747
+    },
+    "Kopi susu": {
+      "count": 101,
+      "share": 0.4334763948497854
+    },
+    "Kroisan": {
+      "count": 73,
+      "share": 0.3133047210300429
+    },
+    "Lapis legit": {
+      "count": 29,
+      "share": 0.12446351931330472
+    },
+    "Matcha": {
+      "count": 2,
+      "share": 0.008583690987124463
+    },
+    "Misoa": {
+      "count": 78,
+      "share": 0.33476394849785407
+    },
+    "Moci": {
+      "count": 34,
+      "share": 0.1459227467811159
+    },
+    "Susu cokelat": {
+      "count": 3,
+      "share": 0.012875536480686695
+    },
+    "Teh Thailand": {
+      "count": 3,
+      "share": 0.012875536480686695
+    },
+    "Teh susu": {
+      "count": 72,
+      "share": 0.3090128755364807
+    },
+    "Tempe mendoan": {
+      "count": 66,
+      "share": 0.2832618025751073
+    },
+    "Ayam bakar": {
+      "count": 44,
+      "share": 0.1888412017167382
+    },
+    "Gudeg": {
+      "count": 98,
+      "share": 0.4206008583690987
+    },
+    "Hamburger": {
+      "count": 27,
+      "share": 0.11587982832618025
+    },
+    "Kopi": {
+      "count": 91,
+      "share": 0.3905579399141631
+    },
+    "Nasi lemak": {
+      "count": 98,
+      "share": 0.4206008583690987
+    },
+    "Piza": {
+      "count": 37,
+      "share": 0.15879828326180256
+    },
+    "Soto Betawi": {
+      "count": 73,
+      "share": 0.3133047210300429
+    },
+    "Wonton": {
+      "count": 53,
+      "share": 0.22746781115879827
+    }
   },
   "Jawa Timur": {
-    "Ayam geprek": 28,
-    "Bakso": 94,
-    "Bubur ayam": 6,
-    "Cilok": 14,
-    "Dimsum": 21,
-    "Donat": 42,
-    "Es teler": 7,
-    "Gado-gado": 25,
-    "Jus": 51,
-    "Mango Sticky Rice": 7,
-    "Lumpia": 21,
-    "Martabak": 5,
-    "Mi ayam": 34,
-    "Mi goreng": 4,
-    "Nasi goreng": 10,
-    "Papeda": 1,
-    "Salad buah": 6,
-    "Seblak": 21,
-    "Siomay": 6,
-    "Soto ayam": 21,
-    "Susu": 12,
-    "Air soda": 119,
-    "Bakwan": 90,
-    "Bento cake": 130,
-    "Bolu kukus": 130,
-    "Bomboloni": 49,
-    "Capcai": 120,
-    "Ketoprak": 115,
-    "Kopi susu": 77,
-    "Kroisan": 69,
-    "Lapis legit": 6,
-    "Misoa": 48,
-    "Moci": 6,
-    "Opor ayam": 1,
-    "Susu cokelat": 35,
-    "Teh susu": 70,
-    "Tempe mendoan": 90,
-    "Ayam bakar": 21,
-    "Bento": 1,
-    "Gudeg": 70,
-    "Hamburger": 7,
-    "Kopi": 68,
-    "Nasi lemak": 70,
-    "Piza": 6,
-    "Soto Betawi": 27,
-    "Wonton": 21
+    "Ayam geprek": {
+      "count": 28,
+      "share": 0.025247971145175834
+    },
+    "Bakso": {
+      "count": 94,
+      "share": 0.08476104598737602
+    },
+    "Bubur ayam": {
+      "count": 6,
+      "share": 0.005410279531109108
+    },
+    "Cilok": {
+      "count": 14,
+      "share": 0.012623985572587917
+    },
+    "Dimsum": {
+      "count": 21,
+      "share": 0.018935978358881875
+    },
+    "Donat": {
+      "count": 42,
+      "share": 0.03787195671776375
+    },
+    "Es teler": {
+      "count": 7,
+      "share": 0.0063119927862939585
+    },
+    "Gado-gado": {
+      "count": 25,
+      "share": 0.02254283137962128
+    },
+    "Jus": {
+      "count": 51,
+      "share": 0.045987376014427414
+    },
+    "Mango Sticky Rice": {
+      "count": 7,
+      "share": 0.0063119927862939585
+    },
+    "Lumpia": {
+      "count": 21,
+      "share": 0.018935978358881875
+    },
+    "Martabak": {
+      "count": 5,
+      "share": 0.004508566275924256
+    },
+    "Mi ayam": {
+      "count": 34,
+      "share": 0.030658250676284943
+    },
+    "Mi goreng": {
+      "count": 4,
+      "share": 0.0036068530207394047
+    },
+    "Nasi goreng": {
+      "count": 10,
+      "share": 0.009017132551848512
+    },
+    "Papeda": {
+      "count": 1,
+      "share": 0.0009017132551848512
+    },
+    "Salad buah": {
+      "count": 6,
+      "share": 0.005410279531109108
+    },
+    "Seblak": {
+      "count": 21,
+      "share": 0.018935978358881875
+    },
+    "Siomay": {
+      "count": 6,
+      "share": 0.005410279531109108
+    },
+    "Soto ayam": {
+      "count": 21,
+      "share": 0.018935978358881875
+    },
+    "Susu": {
+      "count": 12,
+      "share": 0.010820559062218215
+    },
+    "Air soda": {
+      "count": 119,
+      "share": 0.1073038773669973
+    },
+    "Bakwan": {
+      "count": 90,
+      "share": 0.0811541929666366
+    },
+    "Bento cake": {
+      "count": 130,
+      "share": 0.11722272317403065
+    },
+    "Bolu kukus": {
+      "count": 130,
+      "share": 0.11722272317403065
+    },
+    "Bomboloni": {
+      "count": 49,
+      "share": 0.04418394950405771
+    },
+    "Capcai": {
+      "count": 120,
+      "share": 0.10820559062218214
+    },
+    "Ketoprak": {
+      "count": 115,
+      "share": 0.1036970243462579
+    },
+    "Kopi susu": {
+      "count": 77,
+      "share": 0.06943192064923355
+    },
+    "Kroisan": {
+      "count": 69,
+      "share": 0.062218214607754736
+    },
+    "Lapis legit": {
+      "count": 6,
+      "share": 0.005410279531109108
+    },
+    "Misoa": {
+      "count": 48,
+      "share": 0.04328223624887286
+    },
+    "Moci": {
+      "count": 6,
+      "share": 0.005410279531109108
+    },
+    "Opor ayam": {
+      "count": 1,
+      "share": 0.0009017132551848512
+    },
+    "Susu cokelat": {
+      "count": 35,
+      "share": 0.031559963931469794
+    },
+    "Teh susu": {
+      "count": 70,
+      "share": 0.06311992786293959
+    },
+    "Tempe mendoan": {
+      "count": 90,
+      "share": 0.0811541929666366
+    },
+    "Ayam bakar": {
+      "count": 21,
+      "share": 0.018935978358881875
+    },
+    "Bento": {
+      "count": 1,
+      "share": 0.0009017132551848512
+    },
+    "Gudeg": {
+      "count": 70,
+      "share": 0.06311992786293959
+    },
+    "Hamburger": {
+      "count": 7,
+      "share": 0.0063119927862939585
+    },
+    "Kopi": {
+      "count": 68,
+      "share": 0.061316501352569885
+    },
+    "Nasi lemak": {
+      "count": 70,
+      "share": 0.06311992786293959
+    },
+    "Piza": {
+      "count": 6,
+      "share": 0.005410279531109108
+    },
+    "Soto Betawi": {
+      "count": 27,
+      "share": 0.024346257889990983
+    },
+    "Wonton": {
+      "count": 21,
+      "share": 0.018935978358881875
+    }
   }
 }
